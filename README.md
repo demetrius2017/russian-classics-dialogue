@@ -49,5 +49,7 @@
 
 ## Подробнее
 
+- [Те же рассказы, свёрстанные для чтения по ролям](https://book.actor/po-rolyam): список ролей, время чтения, советы для сценки
+- [Сколько часов звучит книга: замер на девяти рассказах](https://book.actor/articles/skolko-chasov-zvuchit-kniga)
 - [Как подготовить книгу к озвучке по ролям](https://book.actor/articles/kak-podgotovit-knigu-k-ozvuchke-po-rolyam)
 - [Сервисы, которые озвучивают книгу по ролям: сравнение](https://book.actor/articles/servisy-ozvuchki-knig-po-rolyam-sravnenie)
