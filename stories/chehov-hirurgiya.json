@@ -1,0 +1,1159 @@
+{
+ "title": "Хирургия",
+ "author": "Антон Чехов",
+ "language": "ru",
+ "text_source": "https://ilibrary.ru/text/982/p.1/index.html",
+ "speakers": [
+  {
+   "id": 0,
+   "name": "Рассказчик",
+   "gender": null
+  },
+  {
+   "id": 1,
+   "name": "Фельдшер Курятин",
+   "gender": "m"
+  },
+  {
+   "id": 2,
+   "name": "Дьячок Вонмигласов",
+   "gender": "m"
+  }
+ ],
+ "lines": [
+  {
+   "n": 1,
+   "paragraph": 1,
+   "kind": "narration",
+   "speaker": 0,
+   "text": "Земская больница."
+  },
+  {
+   "n": 2,
+   "paragraph": 1,
+   "kind": "narration",
+   "speaker": 0,
+   "text": "За отсутствием доктора, уехавшего жениться, больных принимает фельдшер Курятин, толстый человек лет сорока, в поношенной чечунчовой жакетке и в истрепанных триковых брюках."
+  },
+  {
+   "n": 3,
+   "paragraph": 1,
+   "kind": "narration",
+   "speaker": 0,
+   "text": "На лице выражение чувства долга и приятности."
+  },
+  {
+   "n": 4,
+   "paragraph": 1,
+   "kind": "narration",
+   "speaker": 0,
+   "text": "Между указательным и средним пальцами левой руки — сигара, распространяющая зловоние."
+  },
+  {
+   "n": 5,
+   "paragraph": 2,
+   "kind": "narration",
+   "speaker": 0,
+   "text": "В приемную входит дьячок Вонмигласов, высокий коренастый старик в коричневой рясе и с широким кожаным поясом."
+  },
+  {
+   "n": 6,
+   "paragraph": 2,
+   "kind": "narration",
+   "speaker": 0,
+   "text": "Правый глаз с бельмом и полузакрыт, на носу бородавка, похожая издали на большую муху."
+  },
+  {
+   "n": 7,
+   "paragraph": 2,
+   "kind": "narration",
+   "speaker": 0,
+   "text": "Секунду дьячок ищет глазами икону и, не найдя таковой, крестится на бутыль с карболовым раствором, потом вынимает из красного платочка просфору и с поклоном кладет ее перед фельдшером."
+  },
+  {
+   "n": 8,
+   "paragraph": 3,
+   "kind": "speech",
+   "speaker": 1,
+   "text": "— А-а-а... мое вам!"
+  },
+  {
+   "n": 9,
+   "paragraph": 3,
+   "kind": "narration",
+   "speaker": 0,
+   "text": "— зевает фельдшер."
+  },
+  {
+   "n": 10,
+   "paragraph": 3,
+   "kind": "speech",
+   "speaker": 1,
+   "text": "— С чем пожаловали?"
+  },
+  {
+   "n": 11,
+   "paragraph": 4,
+   "kind": "speech",
+   "speaker": 2,
+   "text": "— С воскресным днем вас, Сергей Кузьмич..."
+  },
+  {
+   "n": 12,
+   "paragraph": 4,
+   "kind": "speech",
+   "speaker": 2,
+   "text": "К вашей милости..."
+  },
+  {
+   "n": 13,
+   "paragraph": 4,
+   "kind": "speech",
+   "speaker": 2,
+   "text": "Истинно и правдиво в псалтыри сказано, извините: «Питие мое с плачем растворях»."
+  },
+  {
+   "n": 14,
+   "paragraph": 4,
+   "kind": "speech",
+   "speaker": 2,
+   "text": "Сел намедни со старухой чай пить и — ни боже мой, ни капельки, ни синь-порох, хоть ложись да помирай..."
+  },
+  {
+   "n": 15,
+   "paragraph": 4,
+   "kind": "speech",
+   "speaker": 2,
+   "text": "Хлебнешь чуточку — и силы моей нету!"
+  },
+  {
+   "n": 16,
+   "paragraph": 4,
+   "kind": "speech",
+   "speaker": 2,
+   "text": "А кроме того, что в самом зубе, но и всю эту сторону..."
+  },
+  {
+   "n": 17,
+   "paragraph": 4,
+   "kind": "speech",
+   "speaker": 2,
+   "text": "Так и ломит, так и ломит!"
+  },
+  {
+   "n": 18,
+   "paragraph": 4,
+   "kind": "speech",
+   "speaker": 2,
+   "text": "В ухо отдает, извините, словно в нем гвоздик или другой какой предмет: так и стреляет, так и стреляет!"
+  },
+  {
+   "n": 19,
+   "paragraph": 4,
+   "kind": "speech",
+   "speaker": 2,
+   "text": "Согрешихом и беззаконновахом..."
+  },
+  {
+   "n": 20,
+   "paragraph": 4,
+   "kind": "speech",
+   "speaker": 2,
+   "text": "Студными бо окалях душу грехми и в лености житие мое иждих..."
+  },
+  {
+   "n": 21,
+   "paragraph": 4,
+   "kind": "speech",
+   "speaker": 2,
+   "text": "За грехи, Сергей Кузьмич, за грехи!"
+  },
+  {
+   "n": 22,
+   "paragraph": 4,
+   "kind": "speech",
+   "speaker": 2,
+   "text": "Отец иерей после литургии упрекает: «Косноязычен ты, Ефим, и гугнив стал."
+  },
+  {
+   "n": 23,
+   "paragraph": 4,
+   "kind": "speech",
+   "speaker": 2,
+   "text": "Поешь, и ничего у тебя не разберешь»."
+  },
+  {
+   "n": 24,
+   "paragraph": 4,
+   "kind": "speech",
+   "speaker": 2,
+   "text": "А какое, судите, тут пение, ежели рта раскрыть нельзя, всё распухши, извините, и ночь не спавши..."
+  },
+  {
+   "n": 25,
+   "paragraph": 5,
+   "kind": "speech",
+   "speaker": 1,
+   "text": "— М-да..."
+  },
+  {
+   "n": 26,
+   "paragraph": 5,
+   "kind": "speech",
+   "speaker": 1,
+   "text": "Садитесь..."
+  },
+  {
+   "n": 27,
+   "paragraph": 5,
+   "kind": "speech",
+   "speaker": 1,
+   "text": "Раскройте рот!"
+  },
+  {
+   "n": 28,
+   "paragraph": 6,
+   "kind": "narration",
+   "speaker": 0,
+   "text": "Вонмигласов садится и раскрывает рот."
+  },
+  {
+   "n": 29,
+   "paragraph": 7,
+   "kind": "narration",
+   "speaker": 0,
+   "text": "Курятин хмурится, глядит в рот и среди пожелтевших от времени и табаку зубов усматривает один зуб, украшенный зияющим дуплом."
+  },
+  {
+   "n": 30,
+   "paragraph": 8,
+   "kind": "speech",
+   "speaker": 2,
+   "text": "— Отец диакон велели водку с хреном прикладывать — не помогло."
+  },
+  {
+   "n": 31,
+   "paragraph": 8,
+   "kind": "speech",
+   "speaker": 2,
+   "text": "Гликерия Анисимовна, дай бог им здоровья, дали на руку ниточку носить с Афонской горы да велели теплым молоком зуб полоскать, а я, признаться, ниточку-то надел, а в отношении молока не соблюл: бога боюсь, пост..."
+  },
+  {
+   "n": 32,
+   "paragraph": 9,
+   "kind": "speech",
+   "speaker": 1,
+   "text": "— Предрассудок..."
+  },
+  {
+   "n": 33,
+   "paragraph": 9,
+   "kind": "speech",
+   "speaker": 1,
+   "text": "(пауза)."
+  },
+  {
+   "n": 34,
+   "paragraph": 9,
+   "kind": "speech",
+   "speaker": 1,
+   "text": "Вырвать его нужно, Ефим Михеич!"
+  },
+  {
+   "n": 35,
+   "paragraph": 10,
+   "kind": "speech",
+   "speaker": 2,
+   "text": "— Вам лучше знать, Сергей Кузьмич."
+  },
+  {
+   "n": 36,
+   "paragraph": 10,
+   "kind": "speech",
+   "speaker": 2,
+   "text": "На то вы и обучены, чтоб это дело понимать как оно есть, что вырвать, а что каплями или прочим чем..."
+  },
+  {
+   "n": 37,
+   "paragraph": 10,
+   "kind": "speech",
+   "speaker": 2,
+   "text": "На то вы, благодетели, и поставлены, дай бог вам здоровья, чтоб мы за вас денно и нощно, отцы родные... по гроб жизни..."
+  },
+  {
+   "n": 38,
+   "paragraph": 11,
+   "kind": "speech",
+   "speaker": 1,
+   "text": "— Пустяки..."
+  },
+  {
+   "n": 39,
+   "paragraph": 11,
+   "kind": "narration",
+   "speaker": 0,
+   "text": "— скромничает фельдшер, подходя к шкапу и роясь в инструментах."
+  },
+  {
+   "n": 40,
+   "paragraph": 11,
+   "kind": "speech",
+   "speaker": 1,
+   "text": "— Хирургия — пустяки..."
+  },
+  {
+   "n": 41,
+   "paragraph": 11,
+   "kind": "speech",
+   "speaker": 1,
+   "text": "Тут во всем привычка, твердость руки..."
+  },
+  {
+   "n": 42,
+   "paragraph": 11,
+   "kind": "speech",
+   "speaker": 1,
+   "text": "Раз плюнуть..."
+  },
+  {
+   "n": 43,
+   "paragraph": 11,
+   "kind": "speech",
+   "speaker": 1,
+   "text": "Намедни тоже, вот как и вы, приезжает в больницу помещик Александр Иваныч Египетский..."
+  },
+  {
+   "n": 44,
+   "paragraph": 11,
+   "kind": "speech",
+   "speaker": 1,
+   "text": "Тоже с зубом..."
+  },
+  {
+   "n": 45,
+   "paragraph": 11,
+   "kind": "speech",
+   "speaker": 1,
+   "text": "Человек образованный, обо всем расспрашивает, во всё входит, как и что."
+  },
+  {
+   "n": 46,
+   "paragraph": 11,
+   "kind": "speech",
+   "speaker": 1,
+   "text": "Руку пожимает, по имени и отчеству..."
+  },
+  {
+   "n": 47,
+   "paragraph": 11,
+   "kind": "speech",
+   "speaker": 1,
+   "text": "В Петербурге семь лет жил, всех профессоров перенюхал..."
+  },
+  {
+   "n": 48,
+   "paragraph": 11,
+   "kind": "speech",
+   "speaker": 1,
+   "text": "Долго мы с ним тут..."
+  },
+  {
+   "n": 49,
+   "paragraph": 11,
+   "kind": "speech",
+   "speaker": 1,
+   "text": "Христом-богом молит: вырвите вы мне его, Сергей Кузьмич!"
+  },
+  {
+   "n": 50,
+   "paragraph": 11,
+   "kind": "speech",
+   "speaker": 1,
+   "text": "Отчего же не вырвать?"
+  },
+  {
+   "n": 51,
+   "paragraph": 11,
+   "kind": "speech",
+   "speaker": 1,
+   "text": "Вырвать можно."
+  },
+  {
+   "n": 52,
+   "paragraph": 11,
+   "kind": "speech",
+   "speaker": 1,
+   "text": "Только тут понимать надо, без понятия нельзя..."
+  },
+  {
+   "n": 53,
+   "paragraph": 11,
+   "kind": "speech",
+   "speaker": 1,
+   "text": "Зубы разные бывают."
+  },
+  {
+   "n": 54,
+   "paragraph": 11,
+   "kind": "speech",
+   "speaker": 1,
+   "text": "Один рвешь щипцами, другой козьей ножкой, третий ключом..."
+  },
+  {
+   "n": 55,
+   "paragraph": 11,
+   "kind": "speech",
+   "speaker": 1,
+   "text": "Кому как."
+  },
+  {
+   "n": 56,
+   "paragraph": 12,
+   "kind": "narration",
+   "speaker": 0,
+   "text": "Фельдшер берет козью ножку, минуту смотрит на нее вопросительно, потом кладет и берет щипцы."
+  },
+  {
+   "n": 57,
+   "paragraph": 13,
+   "kind": "speech",
+   "speaker": 1,
+   "text": "— Ну-с, раскройте рот пошире..."
+  },
+  {
+   "n": 58,
+   "paragraph": 13,
+   "kind": "narration",
+   "speaker": 0,
+   "text": "— говорит он, подходя с щипцами к дьячку."
+  },
+  {
+   "n": 59,
+   "paragraph": 13,
+   "kind": "speech",
+   "speaker": 1,
+   "text": "— Сейчас мы его... тово..."
+  },
+  {
+   "n": 60,
+   "paragraph": 13,
+   "kind": "speech",
+   "speaker": 1,
+   "text": "Раз плюнуть..."
+  },
+  {
+   "n": 61,
+   "paragraph": 13,
+   "kind": "speech",
+   "speaker": 1,
+   "text": "Десну подрезать только... тракцию сделать по вертикальной оси... и всё..."
+  },
+  {
+   "n": 62,
+   "paragraph": 13,
+   "kind": "speech",
+   "speaker": 1,
+   "text": "(подрезывает десну) и всё..."
+  },
+  {
+   "n": 63,
+   "paragraph": 14,
+   "kind": "speech",
+   "speaker": 2,
+   "text": "— Благодетели вы наши..."
+  },
+  {
+   "n": 64,
+   "paragraph": 14,
+   "kind": "speech",
+   "speaker": 2,
+   "text": "Нам, дуракам, и невдомек, а вас господь просветил..."
+  },
+  {
+   "n": 65,
+   "paragraph": 15,
+   "kind": "speech",
+   "speaker": 1,
+   "text": "— Не рассуждайте, ежели у вас рот раскрыт..."
+  },
+  {
+   "n": 66,
+   "paragraph": 16,
+   "kind": "speech",
+   "speaker": 1,
+   "text": "— Этот легко рвать, а бывает так, что одни только корешки..."
+  },
+  {
+   "n": 67,
+   "paragraph": 16,
+   "kind": "speech",
+   "speaker": 1,
+   "text": "Этот — раз плюнуть..."
+  },
+  {
+   "n": 68,
+   "paragraph": 16,
+   "kind": "speech",
+   "speaker": 1,
+   "text": "(накладывает щипцы)."
+  },
+  {
+   "n": 69,
+   "paragraph": 16,
+   "kind": "speech",
+   "speaker": 1,
+   "text": "Постойте, не дергайтесь..."
+  },
+  {
+   "n": 70,
+   "paragraph": 16,
+   "kind": "speech",
+   "speaker": 1,
+   "text": "Сидите неподвижно..."
+  },
+  {
+   "n": 71,
+   "paragraph": 16,
+   "kind": "speech",
+   "speaker": 1,
+   "text": "В мгновение ока..."
+  },
+  {
+   "n": 72,
+   "paragraph": 16,
+   "kind": "speech",
+   "speaker": 1,
+   "text": "(делает тракцию)."
+  },
+  {
+   "n": 73,
+   "paragraph": 16,
+   "kind": "speech",
+   "speaker": 1,
+   "text": "Главное, чтоб поглубже взять (тянет)... чтоб коронка не сломалась..."
+  },
+  {
+   "n": 74,
+   "paragraph": 17,
+   "kind": "speech",
+   "speaker": 2,
+   "text": "— Отцы наши..."
+  },
+  {
+   "n": 75,
+   "paragraph": 17,
+   "kind": "speech",
+   "speaker": 2,
+   "text": "Мать пресвятая..."
+  },
+  {
+   "n": 76,
+   "paragraph": 17,
+   "kind": "speech",
+   "speaker": 2,
+   "text": "Ввв..."
+  },
+  {
+   "n": 77,
+   "paragraph": 18,
+   "kind": "speech",
+   "speaker": 1,
+   "text": "— Не тово... не тово... как его?"
+  },
+  {
+   "n": 78,
+   "paragraph": 18,
+   "kind": "speech",
+   "speaker": 1,
+   "text": "Не хватайте руками!"
+  },
+  {
+   "n": 79,
+   "paragraph": 18,
+   "kind": "speech",
+   "speaker": 1,
+   "text": "Пустите руки!"
+  },
+  {
+   "n": 80,
+   "paragraph": 18,
+   "kind": "speech",
+   "speaker": 1,
+   "text": "(тянет)."
+  },
+  {
+   "n": 81,
+   "paragraph": 18,
+   "kind": "speech",
+   "speaker": 1,
+   "text": "Сейчас..."
+  },
+  {
+   "n": 82,
+   "paragraph": 18,
+   "kind": "speech",
+   "speaker": 1,
+   "text": "Вот, вот..."
+  },
+  {
+   "n": 83,
+   "paragraph": 18,
+   "kind": "speech",
+   "speaker": 1,
+   "text": "Дело-то ведь не легкое..."
+  },
+  {
+   "n": 84,
+   "paragraph": 19,
+   "kind": "speech",
+   "speaker": 2,
+   "text": "— Отцы... радетели..."
+  },
+  {
+   "n": 85,
+   "paragraph": 19,
+   "kind": "speech",
+   "speaker": 2,
+   "text": "(кричит)."
+  },
+  {
+   "n": 86,
+   "paragraph": 19,
+   "kind": "speech",
+   "speaker": 2,
+   "text": "Ангелы!"
+  },
+  {
+   "n": 87,
+   "paragraph": 19,
+   "kind": "speech",
+   "speaker": 2,
+   "text": "Ого-го..."
+  },
+  {
+   "n": 88,
+   "paragraph": 19,
+   "kind": "speech",
+   "speaker": 2,
+   "text": "Да дергай же, дергай!"
+  },
+  {
+   "n": 89,
+   "paragraph": 19,
+   "kind": "speech",
+   "speaker": 2,
+   "text": "Чего пять лет тянешь?"
+  },
+  {
+   "n": 90,
+   "paragraph": 20,
+   "kind": "speech",
+   "speaker": 1,
+   "text": "— Дело-то ведь... хирургия..."
+  },
+  {
+   "n": 91,
+   "paragraph": 20,
+   "kind": "speech",
+   "speaker": 1,
+   "text": "Сразу нельзя..."
+  },
+  {
+   "n": 92,
+   "paragraph": 20,
+   "kind": "speech",
+   "speaker": 1,
+   "text": "Вот, вот..."
+  },
+  {
+   "n": 93,
+   "paragraph": 21,
+   "kind": "narration",
+   "speaker": 0,
+   "text": "Вонмигласов поднимает колени до локтей, шевелит пальцами, выпучивает глаза, прерывисто дышит..."
+  },
+  {
+   "n": 94,
+   "paragraph": 21,
+   "kind": "narration",
+   "speaker": 0,
+   "text": "На багровом лице его выступает пот, на глазах слезы."
+  },
+  {
+   "n": 95,
+   "paragraph": 21,
+   "kind": "narration",
+   "speaker": 0,
+   "text": "Курятин сопит, топчется перед дьячком и тянет..."
+  },
+  {
+   "n": 96,
+   "paragraph": 21,
+   "kind": "narration",
+   "speaker": 0,
+   "text": "Проходят мучительнейшие полминуты — и щипцы срываются с зуба."
+  },
+  {
+   "n": 97,
+   "paragraph": 21,
+   "kind": "narration",
+   "speaker": 0,
+   "text": "Дьячок вскакивает и лезет пальцами в рот."
+  },
+  {
+   "n": 98,
+   "paragraph": 21,
+   "kind": "narration",
+   "speaker": 0,
+   "text": "Во рту нащупывает он зуб на старом месте."
+  },
+  {
+   "n": 99,
+   "paragraph": 22,
+   "kind": "speech",
+   "speaker": 2,
+   "text": "— Тянул!"
+  },
+  {
+   "n": 100,
+   "paragraph": 22,
+   "kind": "narration",
+   "speaker": 0,
+   "text": "— говорит он плачущим и в то же время насмешливым голосом."
+  },
+  {
+   "n": 101,
+   "paragraph": 22,
+   "kind": "speech",
+   "speaker": 2,
+   "text": "— Чтоб тебя так на том свете потянуло!"
+  },
+  {
+   "n": 102,
+   "paragraph": 22,
+   "kind": "speech",
+   "speaker": 2,
+   "text": "Благодарим покорно!"
+  },
+  {
+   "n": 103,
+   "paragraph": 22,
+   "kind": "speech",
+   "speaker": 2,
+   "text": "Коли не умеешь рвать, так не берись!"
+  },
+  {
+   "n": 104,
+   "paragraph": 22,
+   "kind": "speech",
+   "speaker": 2,
+   "text": "Света божьего не вижу..."
+  },
+  {
+   "n": 105,
+   "paragraph": 23,
+   "kind": "speech",
+   "speaker": 1,
+   "text": "— А ты зачем руками хватаешь?"
+  },
+  {
+   "n": 106,
+   "paragraph": 23,
+   "kind": "narration",
+   "speaker": 0,
+   "text": "— сердится фельдшер."
+  },
+  {
+   "n": 107,
+   "paragraph": 23,
+   "kind": "speech",
+   "speaker": 1,
+   "text": "— Я тяну, а ты мне под руку толкаешь и разные глупые слова...."
+  },
+  {
+   "n": 108,
+   "paragraph": 23,
+   "kind": "speech",
+   "speaker": 1,
+   "text": "Дура!"
+  },
+  {
+   "n": 109,
+   "paragraph": 24,
+   "kind": "speech",
+   "speaker": 2,
+   "text": "— Сам ты дура!"
+  },
+  {
+   "n": 110,
+   "paragraph": 25,
+   "kind": "speech",
+   "speaker": 1,
+   "text": "— Ты думаешь, мужик, легко зуб-то рвать?"
+  },
+  {
+   "n": 111,
+   "paragraph": 25,
+   "kind": "speech",
+   "speaker": 1,
+   "text": "Возьмись-ка!"
+  },
+  {
+   "n": 112,
+   "paragraph": 25,
+   "kind": "speech",
+   "speaker": 1,
+   "text": "Это не то, что на колокольню полез да в колокола отбарабанил!"
+  },
+  {
+   "n": 113,
+   "paragraph": 25,
+   "kind": "speech",
+   "speaker": 1,
+   "text": "(дразнит)."
+  },
+  {
+   "n": 114,
+   "paragraph": 25,
+   "kind": "speech",
+   "speaker": 1,
+   "text": "«Не умеешь, не умеешь!»"
+  },
+  {
+   "n": 115,
+   "paragraph": 25,
+   "kind": "speech",
+   "speaker": 1,
+   "text": "Скажи, какой указчик нашелся!"
+  },
+  {
+   "n": 116,
+   "paragraph": 25,
+   "kind": "speech",
+   "speaker": 1,
+   "text": "Ишь ты..."
+  },
+  {
+   "n": 117,
+   "paragraph": 25,
+   "kind": "speech",
+   "speaker": 1,
+   "text": "Господину Египетскому, Александру Иванычу, рвал, да и тот ничего, никаких слов..."
+  },
+  {
+   "n": 118,
+   "paragraph": 25,
+   "kind": "speech",
+   "speaker": 1,
+   "text": "Человек почище тебя, а не хватал руками..."
+  },
+  {
+   "n": 119,
+   "paragraph": 25,
+   "kind": "speech",
+   "speaker": 1,
+   "text": "Садись!"
+  },
+  {
+   "n": 120,
+   "paragraph": 25,
+   "kind": "speech",
+   "speaker": 1,
+   "text": "Садись, тебе говорю!"
+  },
+  {
+   "n": 121,
+   "paragraph": 26,
+   "kind": "speech",
+   "speaker": 2,
+   "text": "— Света не вижу..."
+  },
+  {
+   "n": 122,
+   "paragraph": 26,
+   "kind": "speech",
+   "speaker": 2,
+   "text": "Дай дух перевести..."
+  },
+  {
+   "n": 123,
+   "paragraph": 26,
+   "kind": "speech",
+   "speaker": 2,
+   "text": "Ох!"
+  },
+  {
+   "n": 124,
+   "paragraph": 26,
+   "kind": "speech",
+   "speaker": 2,
+   "text": "(садится)."
+  },
+  {
+   "n": 125,
+   "paragraph": 26,
+   "kind": "speech",
+   "speaker": 2,
+   "text": "Не тяни только долго, а дергай."
+  },
+  {
+   "n": 126,
+   "paragraph": 26,
+   "kind": "speech",
+   "speaker": 2,
+   "text": "Ты не тяни, а дергай..."
+  },
+  {
+   "n": 127,
+   "paragraph": 26,
+   "kind": "speech",
+   "speaker": 2,
+   "text": "Сразу!"
+  },
+  {
+   "n": 128,
+   "paragraph": 27,
+   "kind": "speech",
+   "speaker": 1,
+   "text": "— Учи ученого!"
+  },
+  {
+   "n": 129,
+   "paragraph": 27,
+   "kind": "speech",
+   "speaker": 1,
+   "text": "Экий, господи, народ необразованный!"
+  },
+  {
+   "n": 130,
+   "paragraph": 27,
+   "kind": "speech",
+   "speaker": 1,
+   "text": "Живи вот с этакими... очумеешь!"
+  },
+  {
+   "n": 131,
+   "paragraph": 27,
+   "kind": "speech",
+   "speaker": 1,
+   "text": "Раскрой рот..."
+  },
+  {
+   "n": 132,
+   "paragraph": 27,
+   "kind": "speech",
+   "speaker": 1,
+   "text": "(накладывает щипцы)."
+  },
+  {
+   "n": 133,
+   "paragraph": 27,
+   "kind": "speech",
+   "speaker": 1,
+   "text": "Хирургия, брат, не шутка..."
+  },
+  {
+   "n": 134,
+   "paragraph": 27,
+   "kind": "speech",
+   "speaker": 1,
+   "text": "Это не на клиросе читать..."
+  },
+  {
+   "n": 135,
+   "paragraph": 27,
+   "kind": "speech",
+   "speaker": 1,
+   "text": "(делает тракцию)."
+  },
+  {
+   "n": 136,
+   "paragraph": 27,
+   "kind": "speech",
+   "speaker": 1,
+   "text": "Не дергайся..."
+  },
+  {
+   "n": 137,
+   "paragraph": 27,
+   "kind": "speech",
+   "speaker": 1,
+   "text": "Зуб, выходит, застарелый, глубоко корни пустил..."
+  },
+  {
+   "n": 138,
+   "paragraph": 27,
+   "kind": "speech",
+   "speaker": 1,
+   "text": "(тянет)."
+  },
+  {
+   "n": 139,
+   "paragraph": 27,
+   "kind": "speech",
+   "speaker": 1,
+   "text": "Не шевелись..."
+  },
+  {
+   "n": 140,
+   "paragraph": 27,
+   "kind": "speech",
+   "speaker": 1,
+   "text": "Так... так..."
+  },
+  {
+   "n": 141,
+   "paragraph": 27,
+   "kind": "speech",
+   "speaker": 1,
+   "text": "Не шевелись..."
+  },
+  {
+   "n": 142,
+   "paragraph": 27,
+   "kind": "speech",
+   "speaker": 1,
+   "text": "Ну, ну..."
+  },
+  {
+   "n": 143,
+   "paragraph": 27,
+   "kind": "speech",
+   "speaker": 1,
+   "text": "(слышен хрустящий звук)."
+  },
+  {
+   "n": 144,
+   "paragraph": 27,
+   "kind": "speech",
+   "speaker": 1,
+   "text": "Так и знал!"
+  },
+  {
+   "n": 145,
+   "paragraph": 28,
+   "kind": "narration",
+   "speaker": 0,
+   "text": "Вонмигласов сидит минуту неподвижно, словно без чувств."
+  },
+  {
+   "n": 146,
+   "paragraph": 28,
+   "kind": "narration",
+   "speaker": 0,
+   "text": "Он ошеломлен..."
+  },
+  {
+   "n": 147,
+   "paragraph": 28,
+   "kind": "narration",
+   "speaker": 0,
+   "text": "Глаза его тупо глядят в пространство, на бледном лице пот."
+  },
+  {
+   "n": 148,
+   "paragraph": 29,
+   "kind": "speech",
+   "speaker": 1,
+   "text": "— Было б мне козьей ножкой..."
+  },
+  {
+   "n": 149,
+   "paragraph": 29,
+   "kind": "narration",
+   "speaker": 0,
+   "text": "— бормочет фельдшер."
+  },
+  {
+   "n": 150,
+   "paragraph": 29,
+   "kind": "speech",
+   "speaker": 1,
+   "text": "— Этакая оказия!"
+  },
+  {
+   "n": 151,
+   "paragraph": 30,
+   "kind": "narration",
+   "speaker": 0,
+   "text": "Придя в себя, дьячок сует в рот пальцы и на месте больного зуба находит два торчащих выступа."
+  },
+  {
+   "n": 152,
+   "paragraph": 31,
+   "kind": "speech",
+   "speaker": 2,
+   "text": "— Парршивый чёрт..."
+  },
+  {
+   "n": 153,
+   "paragraph": 31,
+   "kind": "narration",
+   "speaker": 0,
+   "text": "— выговаривает он."
+  },
+  {
+   "n": 154,
+   "paragraph": 31,
+   "kind": "speech",
+   "speaker": 2,
+   "text": "— Насажали вас здесь, иродов, на нашу погибель!"
+  },
+  {
+   "n": 155,
+   "paragraph": 32,
+   "kind": "speech",
+   "speaker": 1,
+   "text": "— Поругайся мне еще тут..."
+  },
+  {
+   "n": 156,
+   "paragraph": 32,
+   "kind": "narration",
+   "speaker": 0,
+   "text": "— бормочет фельдшер, кладя в шкап щипцы."
+  },
+  {
+   "n": 157,
+   "paragraph": 32,
+   "kind": "speech",
+   "speaker": 1,
+   "text": "— Невежа..."
+  },
+  {
+   "n": 158,
+   "paragraph": 32,
+   "kind": "speech",
+   "speaker": 1,
+   "text": "Мало тебя в бурсе березой потчевали..."
+  },
+  {
+   "n": 159,
+   "paragraph": 32,
+   "kind": "speech",
+   "speaker": 1,
+   "text": "Господин Египетский, Александр Иваныч, в Петербурге лет семь жил... образованность... один костюм рублей сто стоит... да и то не ругался..."
+  },
+  {
+   "n": 160,
+   "paragraph": 32,
+   "kind": "speech",
+   "speaker": 1,
+   "text": "А ты что за пава такая?"
+  },
+  {
+   "n": 161,
+   "paragraph": 32,
+   "kind": "speech",
+   "speaker": 1,
+   "text": "Ништо тебе, не околеешь!"
+  },
+  {
+   "n": 162,
+   "paragraph": 33,
+   "kind": "narration",
+   "speaker": 0,
+   "text": "Дьячок берет со стола свою просфору и, придерживая щеку рукой, уходит восвояси..."
+  }
+ ]
+}

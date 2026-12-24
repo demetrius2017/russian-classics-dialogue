@@ -1,0 +1,724 @@
+{
+ "title": "Смерть чиновника",
+ "author": "Антон Чехов",
+ "language": "ru",
+ "text_source": "https://ilibrary.ru/text/987/p.1/index.html",
+ "listen": "https://book.actor/classics/9c4100b34c780ed1",
+ "speakers": [
+  {
+   "id": 0,
+   "name": "Рассказчик",
+   "gender": null
+  },
+  {
+   "id": 1,
+   "name": "Червяков",
+   "gender": "m"
+  },
+  {
+   "id": 2,
+   "name": "Генерал Бризжалов",
+   "gender": "m"
+  },
+  {
+   "id": 3,
+   "name": "Жена Червякова",
+   "gender": "f"
+  }
+ ],
+ "lines": [
+  {
+   "n": 1,
+   "paragraph": 1,
+   "kind": "narration",
+   "speaker": 0,
+   "text": "В один прекрасный вечер не менее прекрасный экзекутор, Иван Дмитрич Червяков, сидел во втором ряду кресел и глядел в бинокль на «Корневильские колокола»."
+  },
+  {
+   "n": 2,
+   "paragraph": 1,
+   "kind": "narration",
+   "speaker": 0,
+   "text": "Он глядел и чувствовал себя на верху блаженства."
+  },
+  {
+   "n": 3,
+   "paragraph": 1,
+   "kind": "narration",
+   "speaker": 0,
+   "text": "Но вдруг..."
+  },
+  {
+   "n": 4,
+   "paragraph": 1,
+   "kind": "narration",
+   "speaker": 0,
+   "text": "В рассказах часто встречается это «но вдруг»."
+  },
+  {
+   "n": 5,
+   "paragraph": 1,
+   "kind": "narration",
+   "speaker": 0,
+   "text": "Авторы правы: жизнь так полна внезапностей!"
+  },
+  {
+   "n": 6,
+   "paragraph": 1,
+   "kind": "narration",
+   "speaker": 0,
+   "text": "Но вдруг лицо его поморщилось, глаза подкатились, дыхание остановилось... он отвел от глаз бинокль, нагнулся и.. апчхи!!!"
+  },
+  {
+   "n": 7,
+   "paragraph": 1,
+   "kind": "narration",
+   "speaker": 0,
+   "text": "Чихнул, как видите."
+  },
+  {
+   "n": 8,
+   "paragraph": 1,
+   "kind": "narration",
+   "speaker": 0,
+   "text": "Чихать никому и нигде не возбраняется."
+  },
+  {
+   "n": 9,
+   "paragraph": 1,
+   "kind": "narration",
+   "speaker": 0,
+   "text": "Чихают и мужики, и полицеймейстеры, и иногда даже и тайные советники."
+  },
+  {
+   "n": 10,
+   "paragraph": 1,
+   "kind": "narration",
+   "speaker": 0,
+   "text": "Все чихают."
+  },
+  {
+   "n": 11,
+   "paragraph": 1,
+   "kind": "narration",
+   "speaker": 0,
+   "text": "Червяков нисколько не сконфузился, утерся платочком и, как вежливый человек, поглядел вокруг себя: не обеспокоил ли он кого-нибудь своим чиханьем?"
+  },
+  {
+   "n": 12,
+   "paragraph": 1,
+   "kind": "narration",
+   "speaker": 0,
+   "text": "Но тут уж пришлось сконфузиться."
+  },
+  {
+   "n": 13,
+   "paragraph": 1,
+   "kind": "narration",
+   "speaker": 0,
+   "text": "Он увидел, что старичок, сидевший впереди него, в первом ряду кресел, старательно вытирал свою лысину и шею перчаткой и бормотал что-то."
+  },
+  {
+   "n": 14,
+   "paragraph": 1,
+   "kind": "narration",
+   "speaker": 0,
+   "text": "В старичке Червяков узнал статского генерала Бризжалова, служащего по ведомству путей сообщения."
+  },
+  {
+   "n": 15,
+   "paragraph": 2,
+   "kind": "speech",
+   "speaker": 1,
+   "text": "«Я его обрызгал!"
+  },
+  {
+   "n": 16,
+   "paragraph": 2,
+   "kind": "narration",
+   "speaker": 0,
+   "text": "— подумал Червяков."
+  },
+  {
+   "n": 17,
+   "paragraph": 2,
+   "kind": "speech",
+   "speaker": 1,
+   "text": "— Не мой начальник, чужой, но все-таки неловко."
+  },
+  {
+   "n": 18,
+   "paragraph": 2,
+   "kind": "speech",
+   "speaker": 1,
+   "text": "Извиниться надо»."
+  },
+  {
+   "n": 19,
+   "paragraph": 3,
+   "kind": "narration",
+   "speaker": 0,
+   "text": "Червяков кашлянул, подался туловищем вперед и зашептал генералу на ухо:"
+  },
+  {
+   "n": 20,
+   "paragraph": 4,
+   "kind": "speech",
+   "speaker": 1,
+   "text": "— Извините, ваше — ство, я вас обрызгал... я нечаянно..."
+  },
+  {
+   "n": 21,
+   "paragraph": 5,
+   "kind": "speech",
+   "speaker": 2,
+   "text": "— Ничего, ничего..."
+  },
+  {
+   "n": 22,
+   "paragraph": 6,
+   "kind": "speech",
+   "speaker": 1,
+   "text": "— Ради бога, извините."
+  },
+  {
+   "n": 23,
+   "paragraph": 6,
+   "kind": "speech",
+   "speaker": 1,
+   "text": "Я ведь... я не желал!"
+  },
+  {
+   "n": 24,
+   "paragraph": 7,
+   "kind": "speech",
+   "speaker": 2,
+   "text": "— Ах, сидите, пожалуйста!"
+  },
+  {
+   "n": 25,
+   "paragraph": 7,
+   "kind": "speech",
+   "speaker": 2,
+   "text": "Дайте слушать!"
+  },
+  {
+   "n": 26,
+   "paragraph": 8,
+   "kind": "narration",
+   "speaker": 0,
+   "text": "Червяков сконфузился, глупо улыбнулся и начал глядеть на сцену."
+  },
+  {
+   "n": 27,
+   "paragraph": 8,
+   "kind": "narration",
+   "speaker": 0,
+   "text": "Глядел он, но уж блаженства больше не чувствовал."
+  },
+  {
+   "n": 28,
+   "paragraph": 8,
+   "kind": "narration",
+   "speaker": 0,
+   "text": "Его начало помучивать беспокойство."
+  },
+  {
+   "n": 29,
+   "paragraph": 8,
+   "kind": "narration",
+   "speaker": 0,
+   "text": "В антракте он подошел к Бризжалову, походил возле него и, поборовши робость, пробормотал:"
+  },
+  {
+   "n": 30,
+   "paragraph": 9,
+   "kind": "speech",
+   "speaker": 1,
+   "text": "— Я вас обрызгал, ваше — ство..."
+  },
+  {
+   "n": 31,
+   "paragraph": 9,
+   "kind": "speech",
+   "speaker": 1,
+   "text": "Простите..."
+  },
+  {
+   "n": 32,
+   "paragraph": 9,
+   "kind": "speech",
+   "speaker": 1,
+   "text": "Я ведь... не то чтобы..."
+  },
+  {
+   "n": 33,
+   "paragraph": 10,
+   "kind": "speech",
+   "speaker": 2,
+   "text": "— Ах, полноте..."
+  },
+  {
+   "n": 34,
+   "paragraph": 10,
+   "kind": "speech",
+   "speaker": 2,
+   "text": "Я уж забыл, а вы всё о том же!"
+  },
+  {
+   "n": 35,
+   "paragraph": 10,
+   "kind": "narration",
+   "speaker": 0,
+   "text": "— сказал генерал и нетерпеливо шевельнул нижней губой."
+  },
+  {
+   "n": 36,
+   "paragraph": 11,
+   "kind": "speech",
+   "speaker": 1,
+   "text": "«Забыл, а у самого ехидство в глазах,"
+  },
+  {
+   "n": 37,
+   "paragraph": 11,
+   "kind": "narration",
+   "speaker": 0,
+   "text": "— подумал Червяков, подозрительно поглядывая на генерала."
+  },
+  {
+   "n": 38,
+   "paragraph": 11,
+   "kind": "speech",
+   "speaker": 1,
+   "text": "— И говорить не хочет."
+  },
+  {
+   "n": 39,
+   "paragraph": 11,
+   "kind": "speech",
+   "speaker": 1,
+   "text": "Надо бы ему объяснить, что я вовсе не желал... что это закон природы, а то подумает, что я плюнуть хотел."
+  },
+  {
+   "n": 40,
+   "paragraph": 11,
+   "kind": "speech",
+   "speaker": 1,
+   "text": "Теперь не подумает, так после подумает!..»"
+  },
+  {
+   "n": 41,
+   "paragraph": 12,
+   "kind": "narration",
+   "speaker": 0,
+   "text": "Придя домой, Червяков рассказал жене о своем невежестве."
+  },
+  {
+   "n": 42,
+   "paragraph": 12,
+   "kind": "narration",
+   "speaker": 0,
+   "text": "Жена, как показалось ему, слишком легкомысленно отнеслась к происшедшему; она только испугалась, а потом, когда узнала, что Бризжалов «чужой», успокоилась."
+  },
+  {
+   "n": 43,
+   "paragraph": 13,
+   "kind": "speech",
+   "speaker": 3,
+   "text": "— А все-таки ты сходи, извинись,"
+  },
+  {
+   "n": 44,
+   "paragraph": 13,
+   "kind": "narration",
+   "speaker": 0,
+   "text": "— сказала она."
+  },
+  {
+   "n": 45,
+   "paragraph": 13,
+   "kind": "speech",
+   "speaker": 3,
+   "text": "— Подумает, что ты себя в публике держать не умеешь!"
+  },
+  {
+   "n": 46,
+   "paragraph": 14,
+   "kind": "speech",
+   "speaker": 1,
+   "text": "— То-то вот и есть!"
+  },
+  {
+   "n": 47,
+   "paragraph": 14,
+   "kind": "speech",
+   "speaker": 1,
+   "text": "Я извинялся, да он как-то странно..."
+  },
+  {
+   "n": 48,
+   "paragraph": 14,
+   "kind": "speech",
+   "speaker": 1,
+   "text": "Ни одного слова путного не сказал."
+  },
+  {
+   "n": 49,
+   "paragraph": 14,
+   "kind": "speech",
+   "speaker": 1,
+   "text": "Да и некогда было разговаривать."
+  },
+  {
+   "n": 50,
+   "paragraph": 15,
+   "kind": "narration",
+   "speaker": 0,
+   "text": "На другой день Червяков надел новый вицмундир, постригся и пошел к Бризжалову объяснить..."
+  },
+  {
+   "n": 51,
+   "paragraph": 15,
+   "kind": "narration",
+   "speaker": 0,
+   "text": "Войдя в приемную генерала, он увидел там много просителей, а между просителями и самого генерала, который уже начал прием прошений."
+  },
+  {
+   "n": 52,
+   "paragraph": 15,
+   "kind": "narration",
+   "speaker": 0,
+   "text": "Опросив несколько просителей, генерал поднял глаза и на Червякова."
+  },
+  {
+   "n": 53,
+   "paragraph": 16,
+   "kind": "speech",
+   "speaker": 1,
+   "text": "— Вчера в «Аркадии», ежели припомните, ваше — ство,"
+  },
+  {
+   "n": 54,
+   "paragraph": 16,
+   "kind": "narration",
+   "speaker": 0,
+   "text": "— начал докладывать экзекутор,"
+  },
+  {
+   "n": 55,
+   "paragraph": 16,
+   "kind": "speech",
+   "speaker": 1,
+   "text": "— я чихнул-с и... нечаянно обрызгал..."
+  },
+  {
+   "n": 56,
+   "paragraph": 16,
+   "kind": "speech",
+   "speaker": 1,
+   "text": "Изв..."
+  },
+  {
+   "n": 57,
+   "paragraph": 17,
+   "kind": "speech",
+   "speaker": 2,
+   "text": "— Какие пустяки..."
+  },
+  {
+   "n": 58,
+   "paragraph": 17,
+   "kind": "speech",
+   "speaker": 2,
+   "text": "Бог знает что!"
+  },
+  {
+   "n": 59,
+   "paragraph": 17,
+   "kind": "speech",
+   "speaker": 2,
+   "text": "Вам что угодно?"
+  },
+  {
+   "n": 60,
+   "paragraph": 17,
+   "kind": "narration",
+   "speaker": 0,
+   "text": "— обратился генерал к следующему просителю."
+  },
+  {
+   "n": 61,
+   "paragraph": 18,
+   "kind": "speech",
+   "speaker": 1,
+   "text": "«Говорить не хочет!"
+  },
+  {
+   "n": 62,
+   "paragraph": 18,
+   "kind": "narration",
+   "speaker": 0,
+   "text": "— подумал Червяков, бледнея."
+  },
+  {
+   "n": 63,
+   "paragraph": 18,
+   "kind": "speech",
+   "speaker": 1,
+   "text": "— Сердится, значит..."
+  },
+  {
+   "n": 64,
+   "paragraph": 18,
+   "kind": "speech",
+   "speaker": 1,
+   "text": "Нет, этого нельзя так оставить..."
+  },
+  {
+   "n": 65,
+   "paragraph": 18,
+   "kind": "speech",
+   "speaker": 1,
+   "text": "Я ему объясню...»"
+  },
+  {
+   "n": 66,
+   "paragraph": 19,
+   "kind": "narration",
+   "speaker": 0,
+   "text": "Когда генерал кончил беседу с последним просителем и направился во внутренние апартаменты, Червяков шагнул за ним и забормотал:"
+  },
+  {
+   "n": 67,
+   "paragraph": 20,
+   "kind": "speech",
+   "speaker": 1,
+   "text": "— Ваше — ство!"
+  },
+  {
+   "n": 68,
+   "paragraph": 20,
+   "kind": "speech",
+   "speaker": 1,
+   "text": "Ежели я осмеливаюсь беспокоить ваше — ство, то именно из чувства, могу сказать, раскаяния!.."
+  },
+  {
+   "n": 69,
+   "paragraph": 20,
+   "kind": "speech",
+   "speaker": 1,
+   "text": "Не нарочно, сами изволите знать-с!"
+  },
+  {
+   "n": 70,
+   "paragraph": 21,
+   "kind": "narration",
+   "speaker": 0,
+   "text": "Генерал состроил плаксивое лицо и махнул рукой."
+  },
+  {
+   "n": 71,
+   "paragraph": 22,
+   "kind": "speech",
+   "speaker": 2,
+   "text": "— Да вы просто смеетесь, милостисдарь!"
+  },
+  {
+   "n": 72,
+   "paragraph": 22,
+   "kind": "narration",
+   "speaker": 0,
+   "text": "— сказал он, скрываясь за дверью."
+  },
+  {
+   "n": 73,
+   "paragraph": 23,
+   "kind": "speech",
+   "speaker": 1,
+   "text": "«Какие же тут насмешки?"
+  },
+  {
+   "n": 74,
+   "paragraph": 23,
+   "kind": "narration",
+   "speaker": 0,
+   "text": "— подумал Червяков."
+  },
+  {
+   "n": 75,
+   "paragraph": 23,
+   "kind": "speech",
+   "speaker": 1,
+   "text": "— Вовсе тут нет никаких насмешек!"
+  },
+  {
+   "n": 76,
+   "paragraph": 23,
+   "kind": "speech",
+   "speaker": 1,
+   "text": "Генерал, а не может понять!"
+  },
+  {
+   "n": 77,
+   "paragraph": 23,
+   "kind": "speech",
+   "speaker": 1,
+   "text": "Когда так, не стану же я больше извиняться перед этим фанфароном!"
+  },
+  {
+   "n": 78,
+   "paragraph": 23,
+   "kind": "speech",
+   "speaker": 1,
+   "text": "Чёрт с ним!"
+  },
+  {
+   "n": 79,
+   "paragraph": 23,
+   "kind": "speech",
+   "speaker": 1,
+   "text": "Напишу ему письмо, а ходить не стану!"
+  },
+  {
+   "n": 80,
+   "paragraph": 23,
+   "kind": "speech",
+   "speaker": 1,
+   "text": "Ей-богу, не стану!»"
+  },
+  {
+   "n": 81,
+   "paragraph": 24,
+   "kind": "narration",
+   "speaker": 0,
+   "text": "Так думал Червяков, идя домой."
+  },
+  {
+   "n": 82,
+   "paragraph": 24,
+   "kind": "narration",
+   "speaker": 0,
+   "text": "Письма генералу он не написал."
+  },
+  {
+   "n": 83,
+   "paragraph": 24,
+   "kind": "narration",
+   "speaker": 0,
+   "text": "Думал, думал, и никак не выдумал этого письма."
+  },
+  {
+   "n": 84,
+   "paragraph": 24,
+   "kind": "narration",
+   "speaker": 0,
+   "text": "Пришлось на другой день идти самому объяснять."
+  },
+  {
+   "n": 85,
+   "paragraph": 25,
+   "kind": "speech",
+   "speaker": 1,
+   "text": "— Я вчера приходил беспокоить ваше — ство,"
+  },
+  {
+   "n": 86,
+   "paragraph": 25,
+   "kind": "narration",
+   "speaker": 0,
+   "text": "— забормотал он, когда генерал поднял на него вопрошающие глаза,"
+  },
+  {
+   "n": 87,
+   "paragraph": 25,
+   "kind": "speech",
+   "speaker": 1,
+   "text": "— не для того, чтобы смеяться, как вы изволили сказать."
+  },
+  {
+   "n": 88,
+   "paragraph": 25,
+   "kind": "speech",
+   "speaker": 1,
+   "text": "Я извинялся за то, что, чихая, брызнул-с..., а смеяться я и не думал."
+  },
+  {
+   "n": 89,
+   "paragraph": 25,
+   "kind": "speech",
+   "speaker": 1,
+   "text": "Смею ли я смеяться?"
+  },
+  {
+   "n": 90,
+   "paragraph": 25,
+   "kind": "speech",
+   "speaker": 1,
+   "text": "Ежели мы будем смеяться, так никакого тогда, значит, и уважения к персонам... не будет..."
+  },
+  {
+   "n": 91,
+   "paragraph": 26,
+   "kind": "speech",
+   "speaker": 2,
+   "text": "— Пошел вон!!"
+  },
+  {
+   "n": 92,
+   "paragraph": 26,
+   "kind": "narration",
+   "speaker": 0,
+   "text": "— гаркнул вдруг посиневший и затрясшийся генерал."
+  },
+  {
+   "n": 93,
+   "paragraph": 27,
+   "kind": "speech",
+   "speaker": 1,
+   "text": "— Что-с?"
+  },
+  {
+   "n": 94,
+   "paragraph": 27,
+   "kind": "narration",
+   "speaker": 0,
+   "text": "— спросил шёпотом Червяков, млея от ужаса."
+  },
+  {
+   "n": 95,
+   "paragraph": 28,
+   "kind": "speech",
+   "speaker": 2,
+   "text": "— Пошел вон!!"
+  },
+  {
+   "n": 96,
+   "paragraph": 28,
+   "kind": "narration",
+   "speaker": 0,
+   "text": "— повторил генерал, затопав ногами."
+  },
+  {
+   "n": 97,
+   "paragraph": 29,
+   "kind": "narration",
+   "speaker": 0,
+   "text": "В животе у Червякова что-то оторвалось."
+  },
+  {
+   "n": 98,
+   "paragraph": 29,
+   "kind": "narration",
+   "speaker": 0,
+   "text": "Ничего не видя, ничего не слыша, он попятился к двери, вышел на улицу и поплелся..."
+  },
+  {
+   "n": 99,
+   "paragraph": 29,
+   "kind": "narration",
+   "speaker": 0,
+   "text": "Придя машинально домой, не снимая вицмундира, он лег на диван и... помер."
+  }
+ ]
+}

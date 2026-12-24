@@ -1,0 +1,663 @@
+{
+ "title": "Толстый и тонкий",
+ "author": "Антон Чехов",
+ "language": "ru",
+ "text_source": "https://ilibrary.ru/text/464/p.1/index.html",
+ "listen": "https://book.actor/classics/c15945cfb4121e34",
+ "speakers": [
+  {
+   "id": 0,
+   "name": "Рассказчик",
+   "gender": null
+  },
+  {
+   "id": 1,
+   "name": "Михаил",
+   "gender": "m"
+  },
+  {
+   "id": 2,
+   "name": "Порфирий",
+   "gender": "m"
+  }
+ ],
+ "lines": [
+  {
+   "n": 1,
+   "paragraph": 1,
+   "kind": "narration",
+   "speaker": 0,
+   "text": "На вокзале Николаевской железной дороги встретились два приятеля: один толстый, другой тонкий."
+  },
+  {
+   "n": 2,
+   "paragraph": 1,
+   "kind": "narration",
+   "speaker": 0,
+   "text": "Толстый только что пообедал на вокзале, и губы его, подернутые маслом, лоснились, как спелые вишни."
+  },
+  {
+   "n": 3,
+   "paragraph": 1,
+   "kind": "narration",
+   "speaker": 0,
+   "text": "Пахло от него хересом и флер-д'оранжем."
+  },
+  {
+   "n": 4,
+   "paragraph": 1,
+   "kind": "narration",
+   "speaker": 0,
+   "text": "Тонкий же только что вышел из вагона и был навьючен чемоданами, узлами и картонками."
+  },
+  {
+   "n": 5,
+   "paragraph": 1,
+   "kind": "narration",
+   "speaker": 0,
+   "text": "Пахло от него ветчиной и кофейной гущей."
+  },
+  {
+   "n": 6,
+   "paragraph": 1,
+   "kind": "narration",
+   "speaker": 0,
+   "text": "Из-за его спины выглядывала худенькая женщина с длинным подбородком — его жена, и высокий гимназист с прищуренным глазом — его сын."
+  },
+  {
+   "n": 7,
+   "paragraph": 2,
+   "kind": "speech",
+   "speaker": 1,
+   "text": "— Порфирий!"
+  },
+  {
+   "n": 8,
+   "paragraph": 2,
+   "kind": "narration",
+   "speaker": 0,
+   "text": "— воскликнул толстый, увидев тонкого."
+  },
+  {
+   "n": 9,
+   "paragraph": 2,
+   "kind": "speech",
+   "speaker": 1,
+   "text": "— Ты ли это?"
+  },
+  {
+   "n": 10,
+   "paragraph": 2,
+   "kind": "speech",
+   "speaker": 1,
+   "text": "Голубчик мой!"
+  },
+  {
+   "n": 11,
+   "paragraph": 2,
+   "kind": "speech",
+   "speaker": 1,
+   "text": "Сколько зим, сколько лет!"
+  },
+  {
+   "n": 12,
+   "paragraph": 3,
+   "kind": "speech",
+   "speaker": 2,
+   "text": "— Батюшки!"
+  },
+  {
+   "n": 13,
+   "paragraph": 3,
+   "kind": "narration",
+   "speaker": 0,
+   "text": "— изумился тонкий."
+  },
+  {
+   "n": 14,
+   "paragraph": 3,
+   "kind": "speech",
+   "speaker": 2,
+   "text": "— Миша!"
+  },
+  {
+   "n": 15,
+   "paragraph": 3,
+   "kind": "speech",
+   "speaker": 2,
+   "text": "Друг детства!"
+  },
+  {
+   "n": 16,
+   "paragraph": 3,
+   "kind": "speech",
+   "speaker": 2,
+   "text": "Откуда ты взялся?"
+  },
+  {
+   "n": 17,
+   "paragraph": 4,
+   "kind": "narration",
+   "speaker": 0,
+   "text": "Приятели троекратно облобызались и устремили друг на друга глаза, полные слез."
+  },
+  {
+   "n": 18,
+   "paragraph": 4,
+   "kind": "narration",
+   "speaker": 0,
+   "text": "Оба были приятно ошеломлены."
+  },
+  {
+   "n": 19,
+   "paragraph": 5,
+   "kind": "speech",
+   "speaker": 2,
+   "text": "— Милый мой!"
+  },
+  {
+   "n": 20,
+   "paragraph": 5,
+   "kind": "narration",
+   "speaker": 0,
+   "text": "— начал тонкий после лобызания."
+  },
+  {
+   "n": 21,
+   "paragraph": 5,
+   "kind": "speech",
+   "speaker": 2,
+   "text": "— Вот не ожидал!"
+  },
+  {
+   "n": 22,
+   "paragraph": 5,
+   "kind": "speech",
+   "speaker": 2,
+   "text": "Вот сюрприз!"
+  },
+  {
+   "n": 23,
+   "paragraph": 5,
+   "kind": "speech",
+   "speaker": 2,
+   "text": "Ну, да погляди же на меня хорошенько!"
+  },
+  {
+   "n": 24,
+   "paragraph": 5,
+   "kind": "speech",
+   "speaker": 2,
+   "text": "Такой же красавец, как и был!"
+  },
+  {
+   "n": 25,
+   "paragraph": 5,
+   "kind": "speech",
+   "speaker": 2,
+   "text": "Такой же душонок и щеголь!"
+  },
+  {
+   "n": 26,
+   "paragraph": 5,
+   "kind": "speech",
+   "speaker": 2,
+   "text": "Ах ты, господи!"
+  },
+  {
+   "n": 27,
+   "paragraph": 5,
+   "kind": "speech",
+   "speaker": 2,
+   "text": "Ну, что же ты?"
+  },
+  {
+   "n": 28,
+   "paragraph": 5,
+   "kind": "speech",
+   "speaker": 2,
+   "text": "Богат?"
+  },
+  {
+   "n": 29,
+   "paragraph": 5,
+   "kind": "speech",
+   "speaker": 2,
+   "text": "Женат?"
+  },
+  {
+   "n": 30,
+   "paragraph": 5,
+   "kind": "speech",
+   "speaker": 2,
+   "text": "Я уже женат, как видишь..."
+  },
+  {
+   "n": 31,
+   "paragraph": 5,
+   "kind": "speech",
+   "speaker": 2,
+   "text": "Это вот моя жена, Луиза, урожденная Ванценбах... лютеранка..."
+  },
+  {
+   "n": 32,
+   "paragraph": 5,
+   "kind": "speech",
+   "speaker": 2,
+   "text": "А это сын мой, Нафанаил, ученик III класса."
+  },
+  {
+   "n": 33,
+   "paragraph": 5,
+   "kind": "speech",
+   "speaker": 2,
+   "text": "Это, Нафаня, друг моего детства!"
+  },
+  {
+   "n": 34,
+   "paragraph": 5,
+   "kind": "speech",
+   "speaker": 2,
+   "text": "В гимназии вместе учились!"
+  },
+  {
+   "n": 35,
+   "paragraph": 6,
+   "kind": "narration",
+   "speaker": 0,
+   "text": "Нафанаил немного подумал и снял шапку."
+  },
+  {
+   "n": 36,
+   "paragraph": 7,
+   "kind": "speech",
+   "speaker": 2,
+   "text": "— В гимназии вместе учились!"
+  },
+  {
+   "n": 37,
+   "paragraph": 7,
+   "kind": "narration",
+   "speaker": 0,
+   "text": "— продолжал тонкий."
+  },
+  {
+   "n": 38,
+   "paragraph": 7,
+   "kind": "speech",
+   "speaker": 2,
+   "text": "— Помнишь, как тебя дразнили?"
+  },
+  {
+   "n": 39,
+   "paragraph": 7,
+   "kind": "speech",
+   "speaker": 2,
+   "text": "Тебя дразнили Геростратом за то, что ты казенную книжку папироской прожег, а меня Эфиальтом за то, что я ябедничать любил."
+  },
+  {
+   "n": 40,
+   "paragraph": 7,
+   "kind": "speech",
+   "speaker": 2,
+   "text": "Хо-хо..."
+  },
+  {
+   "n": 41,
+   "paragraph": 7,
+   "kind": "speech",
+   "speaker": 2,
+   "text": "Детьми были!"
+  },
+  {
+   "n": 42,
+   "paragraph": 7,
+   "kind": "speech",
+   "speaker": 2,
+   "text": "Не бойся, Нафаня!"
+  },
+  {
+   "n": 43,
+   "paragraph": 7,
+   "kind": "speech",
+   "speaker": 2,
+   "text": "Подойди к нему поближе..."
+  },
+  {
+   "n": 44,
+   "paragraph": 7,
+   "kind": "speech",
+   "speaker": 2,
+   "text": "А это моя жена, урожденная Ванценбах... лютеранка."
+  },
+  {
+   "n": 45,
+   "paragraph": 8,
+   "kind": "narration",
+   "speaker": 0,
+   "text": "Нафанаил немного подумал и спрятался за спину отца."
+  },
+  {
+   "n": 46,
+   "paragraph": 9,
+   "kind": "speech",
+   "speaker": 1,
+   "text": "— Ну, как живешь, друг?"
+  },
+  {
+   "n": 47,
+   "paragraph": 9,
+   "kind": "narration",
+   "speaker": 0,
+   "text": "— спросил толстый, восторженно глядя на друга."
+  },
+  {
+   "n": 48,
+   "paragraph": 9,
+   "kind": "speech",
+   "speaker": 1,
+   "text": "— Служишь где?"
+  },
+  {
+   "n": 49,
+   "paragraph": 9,
+   "kind": "speech",
+   "speaker": 1,
+   "text": "Дослужился?"
+  },
+  {
+   "n": 50,
+   "paragraph": 10,
+   "kind": "speech",
+   "speaker": 2,
+   "text": "— Служу, милый мой!"
+  },
+  {
+   "n": 51,
+   "paragraph": 10,
+   "kind": "speech",
+   "speaker": 2,
+   "text": "Коллежским асессором уже второй год и Станислава имею."
+  },
+  {
+   "n": 52,
+   "paragraph": 10,
+   "kind": "speech",
+   "speaker": 2,
+   "text": "Жалованье плохое... ну, да бог с ним!"
+  },
+  {
+   "n": 53,
+   "paragraph": 10,
+   "kind": "speech",
+   "speaker": 2,
+   "text": "Жена уроки музыки дает, я портсигары приватно из дерева делаю."
+  },
+  {
+   "n": 54,
+   "paragraph": 10,
+   "kind": "speech",
+   "speaker": 2,
+   "text": "Отличные портсигары!"
+  },
+  {
+   "n": 55,
+   "paragraph": 10,
+   "kind": "speech",
+   "speaker": 2,
+   "text": "По рублю за штуку продаю."
+  },
+  {
+   "n": 56,
+   "paragraph": 10,
+   "kind": "speech",
+   "speaker": 2,
+   "text": "Если кто берет десять штук и более, тому, понимаешь, уступка."
+  },
+  {
+   "n": 57,
+   "paragraph": 10,
+   "kind": "speech",
+   "speaker": 2,
+   "text": "Пробавляемся кое-как."
+  },
+  {
+   "n": 58,
+   "paragraph": 10,
+   "kind": "speech",
+   "speaker": 2,
+   "text": "Служил, знаешь, в департаменте, а теперь сюда переведен столоначальником по тому же ведомству..."
+  },
+  {
+   "n": 59,
+   "paragraph": 10,
+   "kind": "speech",
+   "speaker": 2,
+   "text": "Здесь буду служить."
+  },
+  {
+   "n": 60,
+   "paragraph": 10,
+   "kind": "speech",
+   "speaker": 2,
+   "text": "Ну, а ты как?"
+  },
+  {
+   "n": 61,
+   "paragraph": 10,
+   "kind": "speech",
+   "speaker": 2,
+   "text": "Небось, уже статский?"
+  },
+  {
+   "n": 62,
+   "paragraph": 10,
+   "kind": "speech",
+   "speaker": 2,
+   "text": "А?"
+  },
+  {
+   "n": 63,
+   "paragraph": 11,
+   "kind": "speech",
+   "speaker": 1,
+   "text": "— Нет, милый мой, поднимай повыше,"
+  },
+  {
+   "n": 64,
+   "paragraph": 11,
+   "kind": "narration",
+   "speaker": 0,
+   "text": "— сказал толстый."
+  },
+  {
+   "n": 65,
+   "paragraph": 11,
+   "kind": "speech",
+   "speaker": 1,
+   "text": "— Я уже до тайного дослужился..."
+  },
+  {
+   "n": 66,
+   "paragraph": 11,
+   "kind": "speech",
+   "speaker": 1,
+   "text": "Две звезды имею."
+  },
+  {
+   "n": 67,
+   "paragraph": 12,
+   "kind": "narration",
+   "speaker": 0,
+   "text": "Тонкий вдруг побледнел, окаменел, но скоро лицо его искривилось во все стороны широчайшей улыбкой; казалось, что от лица и глаз его посыпались искры."
+  },
+  {
+   "n": 68,
+   "paragraph": 12,
+   "kind": "narration",
+   "speaker": 0,
+   "text": "Сам он съежился, сгорбился, сузился..."
+  },
+  {
+   "n": 69,
+   "paragraph": 12,
+   "kind": "narration",
+   "speaker": 0,
+   "text": "Его чемоданы, узлы и картонки съежились, поморщились..."
+  },
+  {
+   "n": 70,
+   "paragraph": 12,
+   "kind": "narration",
+   "speaker": 0,
+   "text": "Длинный подбородок жены стал еще длиннее;"
+  },
+  {
+   "n": 71,
+   "paragraph": 12,
+   "kind": "narration",
+   "speaker": 0,
+   "text": "Нафанаил вытянулся во фрунт и застегнул все пуговки своего мундира..."
+  },
+  {
+   "n": 72,
+   "paragraph": 13,
+   "kind": "speech",
+   "speaker": 2,
+   "text": "— Я, ваше превосходительство..."
+  },
+  {
+   "n": 73,
+   "paragraph": 13,
+   "kind": "speech",
+   "speaker": 2,
+   "text": "Очень приятно-с!"
+  },
+  {
+   "n": 74,
+   "paragraph": 13,
+   "kind": "speech",
+   "speaker": 2,
+   "text": "Друг, можно сказать, детства и вдруг вышли в такие вельможи-с!"
+  },
+  {
+   "n": 75,
+   "paragraph": 13,
+   "kind": "speech",
+   "speaker": 2,
+   "text": "Хи-хи-с."
+  },
+  {
+   "n": 76,
+   "paragraph": 14,
+   "kind": "speech",
+   "speaker": 1,
+   "text": "— Ну, полно!"
+  },
+  {
+   "n": 77,
+   "paragraph": 14,
+   "kind": "narration",
+   "speaker": 0,
+   "text": "— поморщился толстый."
+  },
+  {
+   "n": 78,
+   "paragraph": 14,
+   "kind": "speech",
+   "speaker": 1,
+   "text": "— Для чего этот тон?"
+  },
+  {
+   "n": 79,
+   "paragraph": 14,
+   "kind": "speech",
+   "speaker": 1,
+   "text": "Мы с тобой друзья детства — и к чему тут это чинопочитание!"
+  },
+  {
+   "n": 80,
+   "paragraph": 15,
+   "kind": "speech",
+   "speaker": 2,
+   "text": "— Помилуйте..."
+  },
+  {
+   "n": 81,
+   "paragraph": 15,
+   "kind": "speech",
+   "speaker": 2,
+   "text": "Что вы-с..."
+  },
+  {
+   "n": 82,
+   "paragraph": 15,
+   "kind": "narration",
+   "speaker": 0,
+   "text": "— захихикал тонкий, еще более съеживаясь."
+  },
+  {
+   "n": 83,
+   "paragraph": 15,
+   "kind": "speech",
+   "speaker": 2,
+   "text": "— Милостивое внимание вашего превосходительства... вроде как бы живительной влаги..."
+  },
+  {
+   "n": 84,
+   "paragraph": 15,
+   "kind": "speech",
+   "speaker": 2,
+   "text": "Это вот, ваше превосходительство, сын мой Нафанаил... жена Луиза, лютеранка, некоторым образом..."
+  },
+  {
+   "n": 85,
+   "paragraph": 16,
+   "kind": "narration",
+   "speaker": 0,
+   "text": "Толстый хотел было возразить что-то, но на лице у тонкого было написано столько благоговения, сладости и почтительной кислоты, что тайного советника стошнило."
+  },
+  {
+   "n": 86,
+   "paragraph": 16,
+   "kind": "narration",
+   "speaker": 0,
+   "text": "Он отвернулся от тонкого и подал ему на прощанье руку."
+  },
+  {
+   "n": 87,
+   "paragraph": 17,
+   "kind": "narration",
+   "speaker": 0,
+   "text": "Тонкий пожал три пальца, поклонился всем туловищем и захихикал, как китаец:"
+  },
+  {
+   "n": 88,
+   "paragraph": 17,
+   "kind": "speech",
+   "speaker": 2,
+   "text": "«хи-хи-хи»."
+  },
+  {
+   "n": 89,
+   "paragraph": 17,
+   "kind": "narration",
+   "speaker": 0,
+   "text": "Жена улыбнулась."
+  },
+  {
+   "n": 90,
+   "paragraph": 17,
+   "kind": "narration",
+   "speaker": 0,
+   "text": "Нафанаил шаркнул ногой и уронил фуражку."
+  },
+  {
+   "n": 91,
+   "paragraph": 17,
+   "kind": "narration",
+   "speaker": 0,
+   "text": "Все трое были приятно ошеломлены."
+  }
+ ]
+}

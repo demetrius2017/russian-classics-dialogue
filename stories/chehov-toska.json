@@ -1,0 +1,1596 @@
+{
+ "title": "Тоска",
+ "author": "Антон Чехов",
+ "language": "ru",
+ "text_source": "https://ilibrary.ru/text/981/p.1/index.html",
+ "listen": "https://book.actor/classics/092d8765e92de492",
+ "speakers": [
+  {
+   "id": 0,
+   "name": "Рассказчик",
+   "gender": null
+  },
+  {
+   "id": 1,
+   "name": "Иона Потапов",
+   "gender": "m"
+  },
+  {
+   "id": 2,
+   "name": "Военный",
+   "gender": "m"
+  },
+  {
+   "id": 3,
+   "name": "Горбач",
+   "gender": "m"
+  },
+  {
+   "id": 4,
+   "name": "Высокий пассажир",
+   "gender": "m"
+  },
+  {
+   "id": 5,
+   "name": "Второй высокий пассажир",
+   "gender": "m"
+  },
+  {
+   "id": 6,
+   "name": "Голоса на улице",
+   "gender": "m"
+  },
+  {
+   "id": 7,
+   "name": "Дворник",
+   "gender": "m"
+  },
+  {
+   "id": 8,
+   "name": "Молодой извозчик",
+   "gender": "m"
+  }
+ ],
+ "lines": [
+  {
+   "n": 1,
+   "paragraph": 1,
+   "kind": "narration",
+   "speaker": 0,
+   "text": "Кому повем печаль мою?.."
+  },
+  {
+   "n": 2,
+   "paragraph": 2,
+   "kind": "narration",
+   "speaker": 0,
+   "text": "Вечерние сумерки."
+  },
+  {
+   "n": 3,
+   "paragraph": 2,
+   "kind": "narration",
+   "speaker": 0,
+   "text": "Крупный мокрый снег лениво кружится около только что зажженных фонарей и тонким мягким пластом ложится на крыши, лошадиные спины, плечи, шапки."
+  },
+  {
+   "n": 4,
+   "paragraph": 2,
+   "kind": "narration",
+   "speaker": 0,
+   "text": "Извозчик Иона Потапов весь бел, как привидение."
+  },
+  {
+   "n": 5,
+   "paragraph": 2,
+   "kind": "narration",
+   "speaker": 0,
+   "text": "Он согнулся, насколько только возможно согнуться живому телу, сидит на козлах и не шевельнется."
+  },
+  {
+   "n": 6,
+   "paragraph": 2,
+   "kind": "narration",
+   "speaker": 0,
+   "text": "Упади на него целый сугроб, то и тогда бы, кажется, он не нашел нужным стряхивать с себя снег..."
+  },
+  {
+   "n": 7,
+   "paragraph": 2,
+   "kind": "narration",
+   "speaker": 0,
+   "text": "Его лошаденка тоже бела и неподвижна."
+  },
+  {
+   "n": 8,
+   "paragraph": 2,
+   "kind": "narration",
+   "speaker": 0,
+   "text": "Своею неподвижностью, угловатостью форм и палкообразной прямизною ног она даже вблизи похожа на копеечную пряничную лошадку."
+  },
+  {
+   "n": 9,
+   "paragraph": 2,
+   "kind": "narration",
+   "speaker": 0,
+   "text": "Она, по всей вероятности, погружена в мысль."
+  },
+  {
+   "n": 10,
+   "paragraph": 2,
+   "kind": "narration",
+   "speaker": 0,
+   "text": "Кого оторвали от плуга, от привычных серых картин и бросили сюда в этот омут, полный чудовищных огней, неугомонного треска и бегущих людей, тому нельзя не думать..."
+  },
+  {
+   "n": 11,
+   "paragraph": 3,
+   "kind": "narration",
+   "speaker": 0,
+   "text": "Иона и его лошаденка не двигаются с места уже давно."
+  },
+  {
+   "n": 12,
+   "paragraph": 3,
+   "kind": "narration",
+   "speaker": 0,
+   "text": "Выехали они со двора еще до обеда, а почина всё нет и нет."
+  },
+  {
+   "n": 13,
+   "paragraph": 3,
+   "kind": "narration",
+   "speaker": 0,
+   "text": "Но вот на город спускается вечерняя мгла."
+  },
+  {
+   "n": 14,
+   "paragraph": 3,
+   "kind": "narration",
+   "speaker": 0,
+   "text": "Бледность фонарных огней уступает свое место живой краске, и уличная суматоха становится шумнее."
+  },
+  {
+   "n": 15,
+   "paragraph": 4,
+   "kind": "speech",
+   "speaker": 2,
+   "text": "— Извозчик, на Выборгскую!"
+  },
+  {
+   "n": 16,
+   "paragraph": 4,
+   "kind": "narration",
+   "speaker": 0,
+   "text": "— слышит Иона."
+  },
+  {
+   "n": 17,
+   "paragraph": 4,
+   "kind": "speech",
+   "speaker": 2,
+   "text": "— Извозчик!"
+  },
+  {
+   "n": 18,
+   "paragraph": 5,
+   "kind": "narration",
+   "speaker": 0,
+   "text": "Иона вздрагивает и сквозь ресницы, облепленные снегом, видит военного в шинели с капюшоном."
+  },
+  {
+   "n": 19,
+   "paragraph": 6,
+   "kind": "speech",
+   "speaker": 2,
+   "text": "— На Выборгскую!"
+  },
+  {
+   "n": 20,
+   "paragraph": 6,
+   "kind": "narration",
+   "speaker": 0,
+   "text": "— повторяет военный."
+  },
+  {
+   "n": 21,
+   "paragraph": 6,
+   "kind": "speech",
+   "speaker": 2,
+   "text": "— Да ты спишь, что ли?"
+  },
+  {
+   "n": 22,
+   "paragraph": 6,
+   "kind": "speech",
+   "speaker": 2,
+   "text": "На Выборгскую!"
+  },
+  {
+   "n": 23,
+   "paragraph": 7,
+   "kind": "narration",
+   "speaker": 0,
+   "text": "В знак согласия Иона дергает вожжи, отчего со спины лошади и с его плеч сыплются пласты снега..."
+  },
+  {
+   "n": 24,
+   "paragraph": 7,
+   "kind": "narration",
+   "speaker": 0,
+   "text": "Военный садится в сани."
+  },
+  {
+   "n": 25,
+   "paragraph": 7,
+   "kind": "narration",
+   "speaker": 0,
+   "text": "Извозчик чмокает губами, вытягивает по-лебединому шею, приподнимается и больше по привычке, чем по нужде, машет кнутом."
+  },
+  {
+   "n": 26,
+   "paragraph": 7,
+   "kind": "narration",
+   "speaker": 0,
+   "text": "Лошаденка тоже вытягивает шею, кривит свои палкообразные ноги и нерешительно двигается с места..."
+  },
+  {
+   "n": 27,
+   "paragraph": 8,
+   "kind": "speech",
+   "speaker": 6,
+   "text": "— Куда прешь, леший!"
+  },
+  {
+   "n": 28,
+   "paragraph": 8,
+   "kind": "narration",
+   "speaker": 0,
+   "text": "— на первых же порах слышит Иона возгласы из темной, движущейся взад и вперед массы."
+  },
+  {
+   "n": 29,
+   "paragraph": 8,
+   "kind": "speech",
+   "speaker": 6,
+   "text": "— Куда черти несут?"
+  },
+  {
+   "n": 30,
+   "paragraph": 8,
+   "kind": "speech",
+   "speaker": 6,
+   "text": "Пррава держи!"
+  },
+  {
+   "n": 31,
+   "paragraph": 9,
+   "kind": "speech",
+   "speaker": 2,
+   "text": "— Ты ездить не умеешь!"
+  },
+  {
+   "n": 32,
+   "paragraph": 9,
+   "kind": "speech",
+   "speaker": 2,
+   "text": "Права держи!"
+  },
+  {
+   "n": 33,
+   "paragraph": 9,
+   "kind": "narration",
+   "speaker": 0,
+   "text": "— сердится военный."
+  },
+  {
+   "n": 34,
+   "paragraph": 10,
+   "kind": "narration",
+   "speaker": 0,
+   "text": "Бранится кучер с кареты, злобно глядит и стряхивает с рукава снег прохожий, перебегавший дорогу и налетевший плечом на морду лошаденки."
+  },
+  {
+   "n": 35,
+   "paragraph": 10,
+   "kind": "narration",
+   "speaker": 0,
+   "text": "Иона ерзает на козлах, как на иголках, тыкает в стороны локтями и водит глазами, как угорелый, словно не понимает, где он и зачем он здесь."
+  },
+  {
+   "n": 36,
+   "paragraph": 11,
+   "kind": "speech",
+   "speaker": 2,
+   "text": "— Какие все подлецы!"
+  },
+  {
+   "n": 37,
+   "paragraph": 11,
+   "kind": "narration",
+   "speaker": 0,
+   "text": "— острит военный."
+  },
+  {
+   "n": 38,
+   "paragraph": 11,
+   "kind": "speech",
+   "speaker": 2,
+   "text": "— Так и норовят столкнуться с тобой или под лошадь попасть."
+  },
+  {
+   "n": 39,
+   "paragraph": 11,
+   "kind": "speech",
+   "speaker": 2,
+   "text": "Это они сговорились."
+  },
+  {
+   "n": 40,
+   "paragraph": 12,
+   "kind": "narration",
+   "speaker": 0,
+   "text": "Иона оглядывается на седока и шевелит губами..."
+  },
+  {
+   "n": 41,
+   "paragraph": 12,
+   "kind": "narration",
+   "speaker": 0,
+   "text": "Хочет он, по-видимому, что-то сказать, но из горла не выходит ничего, кроме сипенья."
+  },
+  {
+   "n": 42,
+   "paragraph": 13,
+   "kind": "speech",
+   "speaker": 2,
+   "text": "— Что?"
+  },
+  {
+   "n": 43,
+   "paragraph": 13,
+   "kind": "narration",
+   "speaker": 0,
+   "text": "— спрашивает военный."
+  },
+  {
+   "n": 44,
+   "paragraph": 14,
+   "kind": "narration",
+   "speaker": 0,
+   "text": "Иона кривит улыбкой рот, напрягает свое горло и сипит:"
+  },
+  {
+   "n": 45,
+   "paragraph": 15,
+   "kind": "speech",
+   "speaker": 1,
+   "text": "— А у меня, барин, тово... сын на этой неделе помер."
+  },
+  {
+   "n": 46,
+   "paragraph": 16,
+   "kind": "speech",
+   "speaker": 2,
+   "text": "— Гм!.."
+  },
+  {
+   "n": 47,
+   "paragraph": 16,
+   "kind": "speech",
+   "speaker": 2,
+   "text": "Отчего же он умер?"
+  },
+  {
+   "n": 48,
+   "paragraph": 17,
+   "kind": "narration",
+   "speaker": 0,
+   "text": "Иона оборачивается всем туловищем к седоку и говорит:"
+  },
+  {
+   "n": 49,
+   "paragraph": 18,
+   "kind": "speech",
+   "speaker": 1,
+   "text": "— А кто ж его знает!"
+  },
+  {
+   "n": 50,
+   "paragraph": 18,
+   "kind": "speech",
+   "speaker": 1,
+   "text": "Должно, от горячки..."
+  },
+  {
+   "n": 51,
+   "paragraph": 18,
+   "kind": "speech",
+   "speaker": 1,
+   "text": "Три дня полежал в больнице и помер..."
+  },
+  {
+   "n": 52,
+   "paragraph": 18,
+   "kind": "speech",
+   "speaker": 1,
+   "text": "Божья воля."
+  },
+  {
+   "n": 53,
+   "paragraph": 19,
+   "kind": "speech",
+   "speaker": 6,
+   "text": "— Сворачивай, дьявол!"
+  },
+  {
+   "n": 54,
+   "paragraph": 19,
+   "kind": "narration",
+   "speaker": 0,
+   "text": "— раздается в потемках."
+  },
+  {
+   "n": 55,
+   "paragraph": 19,
+   "kind": "speech",
+   "speaker": 6,
+   "text": "— Повылазило, что ли, старый пес?"
+  },
+  {
+   "n": 56,
+   "paragraph": 19,
+   "kind": "speech",
+   "speaker": 6,
+   "text": "Гляди глазами!"
+  },
+  {
+   "n": 57,
+   "paragraph": 20,
+   "kind": "speech",
+   "speaker": 2,
+   "text": "— Поезжай, поезжай..."
+  },
+  {
+   "n": 58,
+   "paragraph": 20,
+   "kind": "narration",
+   "speaker": 0,
+   "text": "— говорит седок."
+  },
+  {
+   "n": 59,
+   "paragraph": 20,
+   "kind": "speech",
+   "speaker": 2,
+   "text": "— Этак мы и до завтра не доедем."
+  },
+  {
+   "n": 60,
+   "paragraph": 20,
+   "kind": "speech",
+   "speaker": 2,
+   "text": "Подгони-ка!"
+  },
+  {
+   "n": 61,
+   "paragraph": 21,
+   "kind": "narration",
+   "speaker": 0,
+   "text": "Извозчик опять вытягивает шею, приподнимается и с тяжелой грацией взмахивает кнутом."
+  },
+  {
+   "n": 62,
+   "paragraph": 21,
+   "kind": "narration",
+   "speaker": 0,
+   "text": "Несколько раз потом оглядывается он на седока, но тот закрыл глаза и, по-видимому, не расположен слушать."
+  },
+  {
+   "n": 63,
+   "paragraph": 21,
+   "kind": "narration",
+   "speaker": 0,
+   "text": "Высадив его на Выборгской, он останавливается у трактира, сгибается на козлах и опять не шевельнется..."
+  },
+  {
+   "n": 64,
+   "paragraph": 21,
+   "kind": "narration",
+   "speaker": 0,
+   "text": "Мокрый снег опять красит набело его и лошаденку."
+  },
+  {
+   "n": 65,
+   "paragraph": 21,
+   "kind": "narration",
+   "speaker": 0,
+   "text": "Проходит час, другой..."
+  },
+  {
+   "n": 66,
+   "paragraph": 22,
+   "kind": "narration",
+   "speaker": 0,
+   "text": "По тротуару, громко стуча калошами и перебраниваясь, проходят трое молодых людей: двое из них высоки и тонки, третий мал и горбат."
+  },
+  {
+   "n": 67,
+   "paragraph": 23,
+   "kind": "speech",
+   "speaker": 3,
+   "text": "— Извозчик, к Полицейскому мосту!"
+  },
+  {
+   "n": 68,
+   "paragraph": 23,
+   "kind": "narration",
+   "speaker": 0,
+   "text": "— кричит дребезжащим голосом горбач."
+  },
+  {
+   "n": 69,
+   "paragraph": 23,
+   "kind": "speech",
+   "speaker": 3,
+   "text": "— Троих... двугривенный!"
+  },
+  {
+   "n": 70,
+   "paragraph": 24,
+   "kind": "narration",
+   "speaker": 0,
+   "text": "Иона дергает вожжами и чмокает."
+  },
+  {
+   "n": 71,
+   "paragraph": 24,
+   "kind": "narration",
+   "speaker": 0,
+   "text": "Двугривенный цена не сходная, но ему не до цены..."
+  },
+  {
+   "n": 72,
+   "paragraph": 24,
+   "kind": "narration",
+   "speaker": 0,
+   "text": "Что рубль, что пятак — для него теперь всё равно, были бы только седоки..."
+  },
+  {
+   "n": 73,
+   "paragraph": 24,
+   "kind": "narration",
+   "speaker": 0,
+   "text": "Молодые люди, толкаясь и сквернословя, подходят к саням и все трое сразу лезут на сиденье."
+  },
+  {
+   "n": 74,
+   "paragraph": 24,
+   "kind": "narration",
+   "speaker": 0,
+   "text": "Начинается решение вопроса: кому двум сидеть, а кому третьему стоять?"
+  },
+  {
+   "n": 75,
+   "paragraph": 24,
+   "kind": "narration",
+   "speaker": 0,
+   "text": "После долгой перебранки, капризничанья и попреков приходят к решению, что стоять должен горбач, как самый маленький."
+  },
+  {
+   "n": 76,
+   "paragraph": 25,
+   "kind": "speech",
+   "speaker": 3,
+   "text": "— Ну, погоняй!"
+  },
+  {
+   "n": 77,
+   "paragraph": 25,
+   "kind": "narration",
+   "speaker": 0,
+   "text": "— дребезжит горбач, устанавливаясь и дыша в затылок Ионы."
+  },
+  {
+   "n": 78,
+   "paragraph": 25,
+   "kind": "speech",
+   "speaker": 3,
+   "text": "— Лупи!"
+  },
+  {
+   "n": 79,
+   "paragraph": 25,
+   "kind": "speech",
+   "speaker": 3,
+   "text": "Да и шапка же у тебя, братец!"
+  },
+  {
+   "n": 80,
+   "paragraph": 25,
+   "kind": "speech",
+   "speaker": 3,
+   "text": "Хуже во всем Петербурге не найти..."
+  },
+  {
+   "n": 81,
+   "paragraph": 26,
+   "kind": "speech",
+   "speaker": 1,
+   "text": "— Гы-ы... гы-ы..."
+  },
+  {
+   "n": 82,
+   "paragraph": 26,
+   "kind": "narration",
+   "speaker": 0,
+   "text": "— хохочет Иона."
+  },
+  {
+   "n": 83,
+   "paragraph": 26,
+   "kind": "speech",
+   "speaker": 1,
+   "text": "— Какая есть..."
+  },
+  {
+   "n": 84,
+   "paragraph": 27,
+   "kind": "speech",
+   "speaker": 3,
+   "text": "— Ну ты, какая есть, погоняй!"
+  },
+  {
+   "n": 85,
+   "paragraph": 27,
+   "kind": "speech",
+   "speaker": 3,
+   "text": "Этак ты всю дорогу будешь ехать?"
+  },
+  {
+   "n": 86,
+   "paragraph": 27,
+   "kind": "speech",
+   "speaker": 3,
+   "text": "Да?"
+  },
+  {
+   "n": 87,
+   "paragraph": 27,
+   "kind": "speech",
+   "speaker": 3,
+   "text": "А по шее?.."
+  },
+  {
+   "n": 88,
+   "paragraph": 28,
+   "kind": "speech",
+   "speaker": 4,
+   "text": "— Голова трещит..."
+  },
+  {
+   "n": 89,
+   "paragraph": 28,
+   "kind": "narration",
+   "speaker": 0,
+   "text": "— говорит один из длинных."
+  },
+  {
+   "n": 90,
+   "paragraph": 28,
+   "kind": "speech",
+   "speaker": 4,
+   "text": "— Вчера у Дукмасовых мы вдвоем с Васькой четыре бутылки коньяку выпили."
+  },
+  {
+   "n": 91,
+   "paragraph": 29,
+   "kind": "speech",
+   "speaker": 5,
+   "text": "— Не понимаю, зачем врать!"
+  },
+  {
+   "n": 92,
+   "paragraph": 29,
+   "kind": "narration",
+   "speaker": 0,
+   "text": "— сердится другой длинный."
+  },
+  {
+   "n": 93,
+   "paragraph": 29,
+   "kind": "speech",
+   "speaker": 5,
+   "text": "— Врет, как скотина."
+  },
+  {
+   "n": 94,
+   "paragraph": 30,
+   "kind": "speech",
+   "speaker": 4,
+   "text": "— Накажи меня бог, правда..."
+  },
+  {
+   "n": 95,
+   "paragraph": 31,
+   "kind": "speech",
+   "speaker": 5,
+   "text": "— Это такая же правда, как то, что вошь кашляет."
+  },
+  {
+   "n": 96,
+   "paragraph": 32,
+   "kind": "speech",
+   "speaker": 1,
+   "text": "— Гы-ы!"
+  },
+  {
+   "n": 97,
+   "paragraph": 32,
+   "kind": "narration",
+   "speaker": 0,
+   "text": "— ухмыляется Иона."
+  },
+  {
+   "n": 98,
+   "paragraph": 32,
+   "kind": "speech",
+   "speaker": 1,
+   "text": "— Ве-еселые господа!"
+  },
+  {
+   "n": 99,
+   "paragraph": 33,
+   "kind": "speech",
+   "speaker": 3,
+   "text": "— Тьфу, чтоб тебя черти!.."
+  },
+  {
+   "n": 100,
+   "paragraph": 33,
+   "kind": "narration",
+   "speaker": 0,
+   "text": "— возмущается горбач."
+  },
+  {
+   "n": 101,
+   "paragraph": 33,
+   "kind": "speech",
+   "speaker": 3,
+   "text": "— Поедешь ты, старая холера, или нет?"
+  },
+  {
+   "n": 102,
+   "paragraph": 33,
+   "kind": "speech",
+   "speaker": 3,
+   "text": "Разве так ездят?"
+  },
+  {
+   "n": 103,
+   "paragraph": 33,
+   "kind": "speech",
+   "speaker": 3,
+   "text": "Хлобысни-ка ее кнутом!"
+  },
+  {
+   "n": 104,
+   "paragraph": 33,
+   "kind": "speech",
+   "speaker": 3,
+   "text": "Но, чёрт!"
+  },
+  {
+   "n": 105,
+   "paragraph": 33,
+   "kind": "speech",
+   "speaker": 3,
+   "text": "Но!"
+  },
+  {
+   "n": 106,
+   "paragraph": 33,
+   "kind": "speech",
+   "speaker": 3,
+   "text": "Хорошенько ее!"
+  },
+  {
+   "n": 107,
+   "paragraph": 34,
+   "kind": "narration",
+   "speaker": 0,
+   "text": "Иона чувствует за своей спиной вертящееся тело и голосовую дрожь горбача."
+  },
+  {
+   "n": 108,
+   "paragraph": 34,
+   "kind": "narration",
+   "speaker": 0,
+   "text": "Он слышит обращенную к нему ругань, видит людей, и чувство одиночества начинает мало-помалу отлегать от груди."
+  },
+  {
+   "n": 109,
+   "paragraph": 34,
+   "kind": "narration",
+   "speaker": 0,
+   "text": "Горбач бранится до тех пор, пока не давится вычурным, шестиэтажным ругательством и не разражается кашлем."
+  },
+  {
+   "n": 110,
+   "paragraph": 34,
+   "kind": "narration",
+   "speaker": 0,
+   "text": "Длинные начинают говорить о какой-то Надежде Петровне."
+  },
+  {
+   "n": 111,
+   "paragraph": 34,
+   "kind": "narration",
+   "speaker": 0,
+   "text": "Иона оглядывается на них."
+  },
+  {
+   "n": 112,
+   "paragraph": 34,
+   "kind": "narration",
+   "speaker": 0,
+   "text": "Дождавшись короткой паузы, он оглядывается еще раз и бормочет:"
+  },
+  {
+   "n": 113,
+   "paragraph": 35,
+   "kind": "speech",
+   "speaker": 1,
+   "text": "— А у меня на этой неделе... тово... сын помер!"
+  },
+  {
+   "n": 114,
+   "paragraph": 36,
+   "kind": "speech",
+   "speaker": 3,
+   "text": "— Все помрем..."
+  },
+  {
+   "n": 115,
+   "paragraph": 36,
+   "kind": "narration",
+   "speaker": 0,
+   "text": "— вздыхает горбач, вытирая после кашля губы."
+  },
+  {
+   "n": 116,
+   "paragraph": 36,
+   "kind": "speech",
+   "speaker": 3,
+   "text": "— Ну, погоняй, погоняй!"
+  },
+  {
+   "n": 117,
+   "paragraph": 36,
+   "kind": "speech",
+   "speaker": 3,
+   "text": "Господа, я решительно не могу дальше так ехать!"
+  },
+  {
+   "n": 118,
+   "paragraph": 36,
+   "kind": "speech",
+   "speaker": 3,
+   "text": "Когда он нас довезет?"
+  },
+  {
+   "n": 119,
+   "paragraph": 37,
+   "kind": "speech",
+   "speaker": 4,
+   "text": "— А ты его легонечко подбодри... в шею!"
+  },
+  {
+   "n": 120,
+   "paragraph": 38,
+   "kind": "speech",
+   "speaker": 3,
+   "text": "— Старая холера, слышишь?"
+  },
+  {
+   "n": 121,
+   "paragraph": 38,
+   "kind": "speech",
+   "speaker": 3,
+   "text": "Ведь шею накостыляю!.."
+  },
+  {
+   "n": 122,
+   "paragraph": 38,
+   "kind": "speech",
+   "speaker": 3,
+   "text": "С вашим братом церемониться, так пешком ходить!.."
+  },
+  {
+   "n": 123,
+   "paragraph": 38,
+   "kind": "speech",
+   "speaker": 3,
+   "text": "Ты слышишь, Змей Горыныч?"
+  },
+  {
+   "n": 124,
+   "paragraph": 38,
+   "kind": "speech",
+   "speaker": 3,
+   "text": "Или тебе плевать на наши слова?"
+  },
+  {
+   "n": 125,
+   "paragraph": 39,
+   "kind": "narration",
+   "speaker": 0,
+   "text": "И Иона больше слышит, чем чувствует, звуки подзатыльника."
+  },
+  {
+   "n": 126,
+   "paragraph": 40,
+   "kind": "speech",
+   "speaker": 1,
+   "text": "— Гы-ы..."
+  },
+  {
+   "n": 127,
+   "paragraph": 40,
+   "kind": "narration",
+   "speaker": 0,
+   "text": "— смеется он."
+  },
+  {
+   "n": 128,
+   "paragraph": 40,
+   "kind": "speech",
+   "speaker": 1,
+   "text": "— Веселые господа... дай бог здоровья!"
+  },
+  {
+   "n": 129,
+   "paragraph": 41,
+   "kind": "speech",
+   "speaker": 4,
+   "text": "— Извозчик, ты женат?"
+  },
+  {
+   "n": 130,
+   "paragraph": 41,
+   "kind": "narration",
+   "speaker": 0,
+   "text": "— спрашивает длинный."
+  },
+  {
+   "n": 131,
+   "paragraph": 42,
+   "kind": "speech",
+   "speaker": 1,
+   "text": "— Я-то?"
+  },
+  {
+   "n": 132,
+   "paragraph": 42,
+   "kind": "speech",
+   "speaker": 1,
+   "text": "Гы-ы... ве-еселые господа!"
+  },
+  {
+   "n": 133,
+   "paragraph": 42,
+   "kind": "speech",
+   "speaker": 1,
+   "text": "Таперя у меля одна жена — сырая земля..."
+  },
+  {
+   "n": 134,
+   "paragraph": 42,
+   "kind": "speech",
+   "speaker": 1,
+   "text": "Хи-хо-хо..."
+  },
+  {
+   "n": 135,
+   "paragraph": 42,
+   "kind": "speech",
+   "speaker": 1,
+   "text": "Могила, то есть!.."
+  },
+  {
+   "n": 136,
+   "paragraph": 42,
+   "kind": "speech",
+   "speaker": 1,
+   "text": "Сын-то вот помер, а я жив..."
+  },
+  {
+   "n": 137,
+   "paragraph": 42,
+   "kind": "speech",
+   "speaker": 1,
+   "text": "Чудное дело, смерть дверью обозналась..."
+  },
+  {
+   "n": 138,
+   "paragraph": 42,
+   "kind": "speech",
+   "speaker": 1,
+   "text": "Заместо того, чтоб ко мне идтить, она к сыну..."
+  },
+  {
+   "n": 139,
+   "paragraph": 43,
+   "kind": "narration",
+   "speaker": 0,
+   "text": "И Иона оборачивается, чтобы рассказать, как умер его сын, но тут горбач легко вздыхает и заявляет, что, слава богу, они, наконец, приехали."
+  },
+  {
+   "n": 140,
+   "paragraph": 43,
+   "kind": "narration",
+   "speaker": 0,
+   "text": "Получив двугривенный, Иона долго глядит вслед гулякам, исчезающим в темном подъезде."
+  },
+  {
+   "n": 141,
+   "paragraph": 43,
+   "kind": "narration",
+   "speaker": 0,
+   "text": "Опять он одинок, и опять наступает для него тишина..."
+  },
+  {
+   "n": 142,
+   "paragraph": 43,
+   "kind": "narration",
+   "speaker": 0,
+   "text": "Утихшая ненадолго тоска появляется вновь и распирает грудь еще с большей силой."
+  },
+  {
+   "n": 143,
+   "paragraph": 43,
+   "kind": "narration",
+   "speaker": 0,
+   "text": "Глаза Ионы тревожно и мученически бегают по толпам, снующим по обе стороны улицы: не найдется ли из этих тысяч людей хоть один, который выслушал бы его?"
+  },
+  {
+   "n": 144,
+   "paragraph": 43,
+   "kind": "narration",
+   "speaker": 0,
+   "text": "Но толпы бегут, не замечая ни его, ни тоски..."
+  },
+  {
+   "n": 145,
+   "paragraph": 43,
+   "kind": "narration",
+   "speaker": 0,
+   "text": "Тоска громадная, не знающая границ."
+  },
+  {
+   "n": 146,
+   "paragraph": 43,
+   "kind": "narration",
+   "speaker": 0,
+   "text": "Лопни грудь Ионы и вылейся из нее тоска, так она бы, кажется, весь свет залила, но, тем не менее, ее не видно."
+  },
+  {
+   "n": 147,
+   "paragraph": 43,
+   "kind": "narration",
+   "speaker": 0,
+   "text": "Она сумела поместиться в такую ничтожную скорлупу, что ее не увидишь днем с огнем..."
+  },
+  {
+   "n": 148,
+   "paragraph": 44,
+   "kind": "narration",
+   "speaker": 0,
+   "text": "Иона видит дворника с кульком и решает заговорить с ним."
+  },
+  {
+   "n": 149,
+   "paragraph": 45,
+   "kind": "speech",
+   "speaker": 1,
+   "text": "— Милый, который теперь час будет?"
+  },
+  {
+   "n": 150,
+   "paragraph": 45,
+   "kind": "narration",
+   "speaker": 0,
+   "text": "— спрашивает он."
+  },
+  {
+   "n": 151,
+   "paragraph": 46,
+   "kind": "speech",
+   "speaker": 7,
+   "text": "— Десятый..."
+  },
+  {
+   "n": 152,
+   "paragraph": 46,
+   "kind": "speech",
+   "speaker": 7,
+   "text": "Чего же стал здесь?"
+  },
+  {
+   "n": 153,
+   "paragraph": 46,
+   "kind": "speech",
+   "speaker": 7,
+   "text": "Проезжай!"
+  },
+  {
+   "n": 154,
+   "paragraph": 47,
+   "kind": "narration",
+   "speaker": 0,
+   "text": "Иона отъезжает на несколько шагов, изгибается и отдается тоске..."
+  },
+  {
+   "n": 155,
+   "paragraph": 47,
+   "kind": "narration",
+   "speaker": 0,
+   "text": "Обращаться к людям он считает уже бесполезным."
+  },
+  {
+   "n": 156,
+   "paragraph": 47,
+   "kind": "narration",
+   "speaker": 0,
+   "text": "Но не проходит и пяти минут, как он выпрямляется, встряхивает головой, словно почувствовал острую боль, и дергает вожжи..."
+  },
+  {
+   "n": 157,
+   "paragraph": 47,
+   "kind": "narration",
+   "speaker": 0,
+   "text": "Ему невмоготу."
+  },
+  {
+   "n": 158,
+   "paragraph": 48,
+   "kind": "speech",
+   "speaker": 1,
+   "text": "«Ко двору,"
+  },
+  {
+   "n": 159,
+   "paragraph": 48,
+   "kind": "narration",
+   "speaker": 0,
+   "text": "— думает он."
+  },
+  {
+   "n": 160,
+   "paragraph": 48,
+   "kind": "speech",
+   "speaker": 1,
+   "text": "— Ко двору!»"
+  },
+  {
+   "n": 161,
+   "paragraph": 49,
+   "kind": "narration",
+   "speaker": 0,
+   "text": "И лошаденка, точно поняв его мысль, начинает бежать рысцой."
+  },
+  {
+   "n": 162,
+   "paragraph": 49,
+   "kind": "narration",
+   "speaker": 0,
+   "text": "Спустя часа полтора, Иона сидит уже около большой грязной печи."
+  },
+  {
+   "n": 163,
+   "paragraph": 49,
+   "kind": "narration",
+   "speaker": 0,
+   "text": "На печи, на полу, на скамьях храпит народ."
+  },
+  {
+   "n": 164,
+   "paragraph": 49,
+   "kind": "narration",
+   "speaker": 0,
+   "text": "В воздухе «спираль» и духота..."
+  },
+  {
+   "n": 165,
+   "paragraph": 49,
+   "kind": "narration",
+   "speaker": 0,
+   "text": "Иона глядит на спящих, почесывается и жалеет, что так рано вернулся домой..."
+  },
+  {
+   "n": 166,
+   "paragraph": 50,
+   "kind": "speech",
+   "speaker": 1,
+   "text": "«И на овес не выездил,"
+  },
+  {
+   "n": 167,
+   "paragraph": 50,
+   "kind": "narration",
+   "speaker": 0,
+   "text": "— думает он."
+  },
+  {
+   "n": 168,
+   "paragraph": 50,
+   "kind": "speech",
+   "speaker": 1,
+   "text": "— Оттого-то вот и тоска."
+  },
+  {
+   "n": 169,
+   "paragraph": 50,
+   "kind": "speech",
+   "speaker": 1,
+   "text": "Человек, который знающий свое дело... который и сам сыт, и лошадь сыта, завсегда покоен...»"
+  },
+  {
+   "n": 170,
+   "paragraph": 51,
+   "kind": "narration",
+   "speaker": 0,
+   "text": "В одном из углов поднимается молодой извозчик, сонно крякает и тянется к ведру с водой."
+  },
+  {
+   "n": 171,
+   "paragraph": 52,
+   "kind": "speech",
+   "speaker": 1,
+   "text": "— Пить захотел?"
+  },
+  {
+   "n": 172,
+   "paragraph": 52,
+   "kind": "narration",
+   "speaker": 0,
+   "text": "— спрашивает Иона."
+  },
+  {
+   "n": 173,
+   "paragraph": 53,
+   "kind": "speech",
+   "speaker": 8,
+   "text": "— Стало быть, пить!"
+  },
+  {
+   "n": 174,
+   "paragraph": 54,
+   "kind": "speech",
+   "speaker": 1,
+   "text": "— Так..."
+  },
+  {
+   "n": 175,
+   "paragraph": 54,
+   "kind": "speech",
+   "speaker": 1,
+   "text": "На здоровье..."
+  },
+  {
+   "n": 176,
+   "paragraph": 54,
+   "kind": "speech",
+   "speaker": 1,
+   "text": "А у меня, брат, сын помер..."
+  },
+  {
+   "n": 177,
+   "paragraph": 54,
+   "kind": "speech",
+   "speaker": 1,
+   "text": "Слыхал?"
+  },
+  {
+   "n": 178,
+   "paragraph": 54,
+   "kind": "speech",
+   "speaker": 1,
+   "text": "На этой неделе в больнице..."
+  },
+  {
+   "n": 179,
+   "paragraph": 54,
+   "kind": "speech",
+   "speaker": 1,
+   "text": "История!"
+  },
+  {
+   "n": 180,
+   "paragraph": 55,
+   "kind": "narration",
+   "speaker": 0,
+   "text": "Иона смотрит, какой эффект произвели его слова, но не видит ничего."
+  },
+  {
+   "n": 181,
+   "paragraph": 55,
+   "kind": "narration",
+   "speaker": 0,
+   "text": "Молодой укрылся с головой и уже спит."
+  },
+  {
+   "n": 182,
+   "paragraph": 55,
+   "kind": "narration",
+   "speaker": 0,
+   "text": "Старик вздыхает и чешется..."
+  },
+  {
+   "n": 183,
+   "paragraph": 55,
+   "kind": "narration",
+   "speaker": 0,
+   "text": "Как молодому хотелось пить, так ему хочется говорить."
+  },
+  {
+   "n": 184,
+   "paragraph": 55,
+   "kind": "narration",
+   "speaker": 0,
+   "text": "Скоро будет неделя, как умер сын, а он еще путем не говорил ни с кем..."
+  },
+  {
+   "n": 185,
+   "paragraph": 55,
+   "kind": "narration",
+   "speaker": 0,
+   "text": "Нужно поговорить с толком, с расстановкой..."
+  },
+  {
+   "n": 186,
+   "paragraph": 55,
+   "kind": "narration",
+   "speaker": 0,
+   "text": "Надо рассказать, как заболел сын, как он мучился, что говорил перед смертью, как умер..."
+  },
+  {
+   "n": 187,
+   "paragraph": 55,
+   "kind": "narration",
+   "speaker": 0,
+   "text": "Нужно описать похороны и поездку в больницу за одеждой покойника."
+  },
+  {
+   "n": 188,
+   "paragraph": 55,
+   "kind": "narration",
+   "speaker": 0,
+   "text": "В деревне осталась дочка Анисья..."
+  },
+  {
+   "n": 189,
+   "paragraph": 55,
+   "kind": "narration",
+   "speaker": 0,
+   "text": "И про нее нужно поговорить..."
+  },
+  {
+   "n": 190,
+   "paragraph": 55,
+   "kind": "narration",
+   "speaker": 0,
+   "text": "Да мало ли о чем он может теперь поговорить?"
+  },
+  {
+   "n": 191,
+   "paragraph": 55,
+   "kind": "narration",
+   "speaker": 0,
+   "text": "Слушатель должен охать, вздыхать, причитывать..."
+  },
+  {
+   "n": 192,
+   "paragraph": 55,
+   "kind": "narration",
+   "speaker": 0,
+   "text": "А с бабами говорить еще лучше."
+  },
+  {
+   "n": 193,
+   "paragraph": 55,
+   "kind": "narration",
+   "speaker": 0,
+   "text": "Те хоть и дуры, но ревут от двух слов."
+  },
+  {
+   "n": 194,
+   "paragraph": 56,
+   "kind": "speech",
+   "speaker": 1,
+   "text": "«Пойти лошадь поглядеть,"
+  },
+  {
+   "n": 195,
+   "paragraph": 56,
+   "kind": "narration",
+   "speaker": 0,
+   "text": "— думает Иона."
+  },
+  {
+   "n": 196,
+   "paragraph": 56,
+   "kind": "speech",
+   "speaker": 1,
+   "text": "— Спать всегда успеешь..."
+  },
+  {
+   "n": 197,
+   "paragraph": 56,
+   "kind": "speech",
+   "speaker": 1,
+   "text": "Небось, выспишься...»"
+  },
+  {
+   "n": 198,
+   "paragraph": 57,
+   "kind": "narration",
+   "speaker": 0,
+   "text": "Он одевается и идет в конюшню, где стоит его лошадь."
+  },
+  {
+   "n": 199,
+   "paragraph": 57,
+   "kind": "narration",
+   "speaker": 0,
+   "text": "Думает он об овсе, сене, о погоде..."
+  },
+  {
+   "n": 200,
+   "paragraph": 57,
+   "kind": "narration",
+   "speaker": 0,
+   "text": "Про сына, когда один, думать он не может..."
+  },
+  {
+   "n": 201,
+   "paragraph": 57,
+   "kind": "narration",
+   "speaker": 0,
+   "text": "Поговорить с кем-нибудь о нем можно, но самому думать и рисовать себе его образ невыносимо жутко..."
+  },
+  {
+   "n": 202,
+   "paragraph": 58,
+   "kind": "speech",
+   "speaker": 1,
+   "text": "— Жуешь?"
+  },
+  {
+   "n": 203,
+   "paragraph": 58,
+   "kind": "narration",
+   "speaker": 0,
+   "text": "— спрашивает Иона свою лошадь, видя ее блестящие глаза."
+  },
+  {
+   "n": 204,
+   "paragraph": 58,
+   "kind": "speech",
+   "speaker": 1,
+   "text": "— Ну, жуй, жуй..."
+  },
+  {
+   "n": 205,
+   "paragraph": 58,
+   "kind": "speech",
+   "speaker": 1,
+   "text": "Коли на овес не выездили, сено есть будем..."
+  },
+  {
+   "n": 206,
+   "paragraph": 58,
+   "kind": "speech",
+   "speaker": 1,
+   "text": "Да..."
+  },
+  {
+   "n": 207,
+   "paragraph": 58,
+   "kind": "speech",
+   "speaker": 1,
+   "text": "Стар уж стал я ездить..."
+  },
+  {
+   "n": 208,
+   "paragraph": 58,
+   "kind": "speech",
+   "speaker": 1,
+   "text": "Сыну бы ездить, а не мне..."
+  },
+  {
+   "n": 209,
+   "paragraph": 58,
+   "kind": "speech",
+   "speaker": 1,
+   "text": "То настоящий извозчик был..."
+  },
+  {
+   "n": 210,
+   "paragraph": 58,
+   "kind": "speech",
+   "speaker": 1,
+   "text": "Жить бы только..."
+  },
+  {
+   "n": 211,
+   "paragraph": 59,
+   "kind": "narration",
+   "speaker": 0,
+   "text": "Иона молчит некоторое время и продолжает:"
+  },
+  {
+   "n": 212,
+   "paragraph": 60,
+   "kind": "speech",
+   "speaker": 1,
+   "text": "— Так-то, брат кобылочка..."
+  },
+  {
+   "n": 213,
+   "paragraph": 60,
+   "kind": "speech",
+   "speaker": 1,
+   "text": "Нету Кузьмы Ионыча..."
+  },
+  {
+   "n": 214,
+   "paragraph": 60,
+   "kind": "speech",
+   "speaker": 1,
+   "text": "Приказал долго жить..."
+  },
+  {
+   "n": 215,
+   "paragraph": 60,
+   "kind": "speech",
+   "speaker": 1,
+   "text": "Взял и помер зря..."
+  },
+  {
+   "n": 216,
+   "paragraph": 60,
+   "kind": "speech",
+   "speaker": 1,
+   "text": "Таперя, скажем, у тебя жеребеночек, и ты этому жеребеночку родная мать..."
+  },
+  {
+   "n": 217,
+   "paragraph": 60,
+   "kind": "speech",
+   "speaker": 1,
+   "text": "И вдруг, скажем, этот самый жеребеночек приказал долго жить..."
+  },
+  {
+   "n": 218,
+   "paragraph": 60,
+   "kind": "speech",
+   "speaker": 1,
+   "text": "Ведь жалко?"
+  },
+  {
+   "n": 219,
+   "paragraph": 61,
+   "kind": "narration",
+   "speaker": 0,
+   "text": "Лошаденка жует, слушает и дышит на руки своего хозяина..."
+  },
+  {
+   "n": 220,
+   "paragraph": 62,
+   "kind": "narration",
+   "speaker": 0,
+   "text": "Иона увлекается и рассказывает ей всё..."
+  }
+ ]
+}

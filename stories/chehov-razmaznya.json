@@ -1,0 +1,635 @@
+{
+ "title": "Размазня",
+ "author": "Антон Чехов",
+ "language": "ru",
+ "text_source": "https://ilibrary.ru/text/984/p.1/index.html",
+ "listen": "https://book.actor/classics/b887e704ac8a60b3",
+ "speakers": [
+  {
+   "id": 0,
+   "name": "Рассказчик",
+   "gender": null
+  },
+  {
+   "id": 1,
+   "name": "Хозяин дома",
+   "gender": "m"
+  },
+  {
+   "id": 2,
+   "name": "Юлия Васильевна",
+   "gender": "f"
+  }
+ ],
+ "lines": [
+  {
+   "n": 1,
+   "paragraph": 1,
+   "kind": "narration",
+   "speaker": 0,
+   "text": "На днях я пригласил к себе в кабинет гувернантку моих детей, Юлию Васильевну."
+  },
+  {
+   "n": 2,
+   "paragraph": 1,
+   "kind": "narration",
+   "speaker": 0,
+   "text": "Нужно было посчитаться."
+  },
+  {
+   "n": 3,
+   "paragraph": 2,
+   "kind": "speech",
+   "speaker": 1,
+   "text": "— Садитесь, Юлия Васильевна!"
+  },
+  {
+   "n": 4,
+   "paragraph": 2,
+   "kind": "narration",
+   "speaker": 0,
+   "text": "— сказал я ей."
+  },
+  {
+   "n": 5,
+   "paragraph": 2,
+   "kind": "speech",
+   "speaker": 1,
+   "text": "— Давайте посчитаемся."
+  },
+  {
+   "n": 6,
+   "paragraph": 2,
+   "kind": "speech",
+   "speaker": 1,
+   "text": "Вам наверное нужны деньги, а вы такая церемонная, что сами не спросите..."
+  },
+  {
+   "n": 7,
+   "paragraph": 2,
+   "kind": "speech",
+   "speaker": 1,
+   "text": "Ну-с..."
+  },
+  {
+   "n": 8,
+   "paragraph": 2,
+   "kind": "speech",
+   "speaker": 1,
+   "text": "Договорились мы с вами по тридцати рублей в месяц..."
+  },
+  {
+   "n": 9,
+   "paragraph": 3,
+   "kind": "speech",
+   "speaker": 2,
+   "text": "— По сорока..."
+  },
+  {
+   "n": 10,
+   "paragraph": 4,
+   "kind": "speech",
+   "speaker": 1,
+   "text": "— Нет, по тридцати..."
+  },
+  {
+   "n": 11,
+   "paragraph": 4,
+   "kind": "speech",
+   "speaker": 1,
+   "text": "У меня записано..."
+  },
+  {
+   "n": 12,
+   "paragraph": 4,
+   "kind": "speech",
+   "speaker": 1,
+   "text": "Я всегда платил гувернанткам по тридцати."
+  },
+  {
+   "n": 13,
+   "paragraph": 4,
+   "kind": "speech",
+   "speaker": 1,
+   "text": "Ну-с, прожили вы два месяца..."
+  },
+  {
+   "n": 14,
+   "paragraph": 5,
+   "kind": "speech",
+   "speaker": 2,
+   "text": "— Два месяца и пять дней..."
+  },
+  {
+   "n": 15,
+   "paragraph": 6,
+   "kind": "speech",
+   "speaker": 1,
+   "text": "— Ровно два месяца..."
+  },
+  {
+   "n": 16,
+   "paragraph": 6,
+   "kind": "speech",
+   "speaker": 1,
+   "text": "У меня так записано."
+  },
+  {
+   "n": 17,
+   "paragraph": 6,
+   "kind": "speech",
+   "speaker": 1,
+   "text": "Следует вам, значит, шестьдесят рублей..."
+  },
+  {
+   "n": 18,
+   "paragraph": 6,
+   "kind": "speech",
+   "speaker": 1,
+   "text": "Вычесть девять воскресений... вы ведь не занимались с Колей по воскресеньям, а гуляли только... да три праздника..."
+  },
+  {
+   "n": 19,
+   "paragraph": 7,
+   "kind": "narration",
+   "speaker": 0,
+   "text": "Юлия Васильевна вспыхнула и затеребила оборочку, но... ни слова!.."
+  },
+  {
+   "n": 20,
+   "paragraph": 8,
+   "kind": "speech",
+   "speaker": 1,
+   "text": "— Три праздника..."
+  },
+  {
+   "n": 21,
+   "paragraph": 8,
+   "kind": "speech",
+   "speaker": 1,
+   "text": "Долой, следовательно, двенадцать рублей..."
+  },
+  {
+   "n": 22,
+   "paragraph": 8,
+   "kind": "speech",
+   "speaker": 1,
+   "text": "Четыре дня Коля был болен и не было занятий..."
+  },
+  {
+   "n": 23,
+   "paragraph": 8,
+   "kind": "speech",
+   "speaker": 1,
+   "text": "Вы занимались с одной только Варей..."
+  },
+  {
+   "n": 24,
+   "paragraph": 8,
+   "kind": "speech",
+   "speaker": 1,
+   "text": "Три дня у вас болели зубы, и моя жена позволила вам не заниматься после обеда..."
+  },
+  {
+   "n": 25,
+   "paragraph": 8,
+   "kind": "speech",
+   "speaker": 1,
+   "text": "Двенадцать и семь — девятнадцать."
+  },
+  {
+   "n": 26,
+   "paragraph": 8,
+   "kind": "speech",
+   "speaker": 1,
+   "text": "Вычесть... останется... гм... сорок один рубль..."
+  },
+  {
+   "n": 27,
+   "paragraph": 8,
+   "kind": "speech",
+   "speaker": 1,
+   "text": "Верно?"
+  },
+  {
+   "n": 28,
+   "paragraph": 9,
+   "kind": "narration",
+   "speaker": 0,
+   "text": "Левый глаз Юлии Васильевны покраснел и наполнился влагой."
+  },
+  {
+   "n": 29,
+   "paragraph": 9,
+   "kind": "narration",
+   "speaker": 0,
+   "text": "Подбородок ее задрожал."
+  },
+  {
+   "n": 30,
+   "paragraph": 9,
+   "kind": "narration",
+   "speaker": 0,
+   "text": "Она нервно закашляла, засморкалась, но — ни слова!.."
+  },
+  {
+   "n": 31,
+   "paragraph": 10,
+   "kind": "speech",
+   "speaker": 1,
+   "text": "— Под Новый год вы разбили чайную чашку с блюдечком."
+  },
+  {
+   "n": 32,
+   "paragraph": 10,
+   "kind": "speech",
+   "speaker": 1,
+   "text": "Долой два рубля..."
+  },
+  {
+   "n": 33,
+   "paragraph": 10,
+   "kind": "speech",
+   "speaker": 1,
+   "text": "Чашка стоит дороже, она фамильная, но... бог с вами!"
+  },
+  {
+   "n": 34,
+   "paragraph": 10,
+   "kind": "speech",
+   "speaker": 1,
+   "text": "Где наше не пропадало?"
+  },
+  {
+   "n": 35,
+   "paragraph": 10,
+   "kind": "speech",
+   "speaker": 1,
+   "text": "Потом-с, по вашему недосмотру Коля полез на дерево и порвал себе сюртучок..."
+  },
+  {
+   "n": 36,
+   "paragraph": 10,
+   "kind": "speech",
+   "speaker": 1,
+   "text": "Долой десять..."
+  },
+  {
+   "n": 37,
+   "paragraph": 10,
+   "kind": "speech",
+   "speaker": 1,
+   "text": "Горничная тоже по вашему недосмотру украла у Вари ботинки."
+  },
+  {
+   "n": 38,
+   "paragraph": 10,
+   "kind": "speech",
+   "speaker": 1,
+   "text": "Вы должны за всем смотреть."
+  },
+  {
+   "n": 39,
+   "paragraph": 10,
+   "kind": "speech",
+   "speaker": 1,
+   "text": "Вы жалованье получаете."
+  },
+  {
+   "n": 40,
+   "paragraph": 10,
+   "kind": "speech",
+   "speaker": 1,
+   "text": "Итак, значит, долой еще пять..."
+  },
+  {
+   "n": 41,
+   "paragraph": 10,
+   "kind": "speech",
+   "speaker": 1,
+   "text": "Десятого января вы взяли у меня десять рублей..."
+  },
+  {
+   "n": 42,
+   "paragraph": 11,
+   "kind": "speech",
+   "speaker": 2,
+   "text": "— Я не брала,"
+  },
+  {
+   "n": 43,
+   "paragraph": 11,
+   "kind": "narration",
+   "speaker": 0,
+   "text": "— шепнула Юлия Васильевна."
+  },
+  {
+   "n": 44,
+   "paragraph": 12,
+   "kind": "speech",
+   "speaker": 1,
+   "text": "— Но у меня записано!"
+  },
+  {
+   "n": 45,
+   "paragraph": 13,
+   "kind": "speech",
+   "speaker": 2,
+   "text": "— Ну, пусть... хорошо."
+  },
+  {
+   "n": 46,
+   "paragraph": 14,
+   "kind": "speech",
+   "speaker": 1,
+   "text": "— Из сорока одного вычесть двадцать семь — останется четырнадцать..."
+  },
+  {
+   "n": 47,
+   "paragraph": 15,
+   "kind": "narration",
+   "speaker": 0,
+   "text": "Оба глаза наполнились слезами..."
+  },
+  {
+   "n": 48,
+   "paragraph": 15,
+   "kind": "narration",
+   "speaker": 0,
+   "text": "На длинном хорошеньком носике выступил пот."
+  },
+  {
+   "n": 49,
+   "paragraph": 15,
+   "kind": "narration",
+   "speaker": 0,
+   "text": "Бедная девочка!"
+  },
+  {
+   "n": 50,
+   "paragraph": 16,
+   "kind": "speech",
+   "speaker": 2,
+   "text": "— Я раз только брала,"
+  },
+  {
+   "n": 51,
+   "paragraph": 16,
+   "kind": "narration",
+   "speaker": 0,
+   "text": "— сказала она дрожащим голосом."
+  },
+  {
+   "n": 52,
+   "paragraph": 16,
+   "kind": "speech",
+   "speaker": 2,
+   "text": "— Я у вашей супруги взяла три рубля..."
+  },
+  {
+   "n": 53,
+   "paragraph": 16,
+   "kind": "speech",
+   "speaker": 2,
+   "text": "Больше не брала..."
+  },
+  {
+   "n": 54,
+   "paragraph": 17,
+   "kind": "speech",
+   "speaker": 1,
+   "text": "— Да?"
+  },
+  {
+   "n": 55,
+   "paragraph": 17,
+   "kind": "speech",
+   "speaker": 1,
+   "text": "Ишь ведь, а у меня и не записано!"
+  },
+  {
+   "n": 56,
+   "paragraph": 17,
+   "kind": "speech",
+   "speaker": 1,
+   "text": "Долой из четырнадцати три, останется одиннадцать..."
+  },
+  {
+   "n": 57,
+   "paragraph": 17,
+   "kind": "speech",
+   "speaker": 1,
+   "text": "Вот вам ваши деньги, милейшая!"
+  },
+  {
+   "n": 58,
+   "paragraph": 17,
+   "kind": "speech",
+   "speaker": 1,
+   "text": "Три... три, три... один и один..."
+  },
+  {
+   "n": 59,
+   "paragraph": 17,
+   "kind": "speech",
+   "speaker": 1,
+   "text": "Получите-с!"
+  },
+  {
+   "n": 60,
+   "paragraph": 18,
+   "kind": "narration",
+   "speaker": 0,
+   "text": "И я подал ей одиннадцать рублей..."
+  },
+  {
+   "n": 61,
+   "paragraph": 18,
+   "kind": "narration",
+   "speaker": 0,
+   "text": "Она взяла и дрожащими пальчиками сунула их в карман."
+  },
+  {
+   "n": 62,
+   "paragraph": 19,
+   "kind": "speech",
+   "speaker": 2,
+   "text": "— Merci,"
+  },
+  {
+   "n": 63,
+   "paragraph": 19,
+   "kind": "narration",
+   "speaker": 0,
+   "text": "— прошептала она."
+  },
+  {
+   "n": 64,
+   "paragraph": 20,
+   "kind": "narration",
+   "speaker": 0,
+   "text": "Я вскочил и заходил по комнате."
+  },
+  {
+   "n": 65,
+   "paragraph": 20,
+   "kind": "narration",
+   "speaker": 0,
+   "text": "Меня охватила злость."
+  },
+  {
+   "n": 66,
+   "paragraph": 21,
+   "kind": "speech",
+   "speaker": 1,
+   "text": "— За что же merci?"
+  },
+  {
+   "n": 67,
+   "paragraph": 21,
+   "kind": "narration",
+   "speaker": 0,
+   "text": "— спросил я."
+  },
+  {
+   "n": 68,
+   "paragraph": 22,
+   "kind": "speech",
+   "speaker": 2,
+   "text": "— За деньги..."
+  },
+  {
+   "n": 69,
+   "paragraph": 23,
+   "kind": "speech",
+   "speaker": 1,
+   "text": "— Но ведь я же вас обобрал, чёрт возьми, ограбил!"
+  },
+  {
+   "n": 70,
+   "paragraph": 23,
+   "kind": "speech",
+   "speaker": 1,
+   "text": "Ведь я украл у вас!"
+  },
+  {
+   "n": 71,
+   "paragraph": 23,
+   "kind": "speech",
+   "speaker": 1,
+   "text": "За что же merci?"
+  },
+  {
+   "n": 72,
+   "paragraph": 24,
+   "kind": "speech",
+   "speaker": 2,
+   "text": "— В других местах мне и вовсе не давали..."
+  },
+  {
+   "n": 73,
+   "paragraph": 25,
+   "kind": "speech",
+   "speaker": 1,
+   "text": "— Не давали?"
+  },
+  {
+   "n": 74,
+   "paragraph": 25,
+   "kind": "speech",
+   "speaker": 1,
+   "text": "И не мудрено!"
+  },
+  {
+   "n": 75,
+   "paragraph": 25,
+   "kind": "speech",
+   "speaker": 1,
+   "text": "Я пошутил над вами, жестокий урок дал вам..."
+  },
+  {
+   "n": 76,
+   "paragraph": 25,
+   "kind": "speech",
+   "speaker": 1,
+   "text": "Я отдам вам все ваши восемьдесят!"
+  },
+  {
+   "n": 77,
+   "paragraph": 25,
+   "kind": "speech",
+   "speaker": 1,
+   "text": "Вон они в конверте для вас приготовлены!"
+  },
+  {
+   "n": 78,
+   "paragraph": 25,
+   "kind": "speech",
+   "speaker": 1,
+   "text": "Но разве можно быть такой кислятиной?"
+  },
+  {
+   "n": 79,
+   "paragraph": 25,
+   "kind": "speech",
+   "speaker": 1,
+   "text": "Отчего вы не протестуете?"
+  },
+  {
+   "n": 80,
+   "paragraph": 25,
+   "kind": "speech",
+   "speaker": 1,
+   "text": "Чего молчите?"
+  },
+  {
+   "n": 81,
+   "paragraph": 25,
+   "kind": "speech",
+   "speaker": 1,
+   "text": "Разве можно на этом свете не быть зубастой?"
+  },
+  {
+   "n": 82,
+   "paragraph": 25,
+   "kind": "speech",
+   "speaker": 1,
+   "text": "Разве можно быть такой размазней?"
+  },
+  {
+   "n": 83,
+   "paragraph": 26,
+   "kind": "narration",
+   "speaker": 0,
+   "text": "Она кисло улыбнулась, и я прочел на ее лице:"
+  },
+  {
+   "n": 84,
+   "paragraph": 26,
+   "kind": "speech",
+   "speaker": 2,
+   "text": "«Можно!»"
+  },
+  {
+   "n": 85,
+   "paragraph": 27,
+   "kind": "narration",
+   "speaker": 0,
+   "text": "Я попросил у нее прощение за жестокий урок и отдал ей, к великому ее удивлению, все восемьдесят."
+  },
+  {
+   "n": 86,
+   "paragraph": 27,
+   "kind": "narration",
+   "speaker": 0,
+   "text": "Она робко замерсикала и вышла..."
+  },
+  {
+   "n": 87,
+   "paragraph": 27,
+   "kind": "narration",
+   "speaker": 0,
+   "text": "Я поглядел ей вслед и подумал: легко на этом свете быть сильным!"
+  }
+ ]
+}

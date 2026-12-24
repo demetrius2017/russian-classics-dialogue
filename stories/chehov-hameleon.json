@@ -1,0 +1,1154 @@
+{
+ "title": "Хамелеон",
+ "author": "Антон Чехов",
+ "language": "ru",
+ "text_source": "https://ilibrary.ru/text/463/p.1/index.html",
+ "listen": "https://book.actor/classics/c5ded33f5b605cf1",
+ "speakers": [
+  {
+   "id": 0,
+   "name": "Рассказчик",
+   "gender": null
+  },
+  {
+   "id": 1,
+   "name": "Очумелов",
+   "gender": "m"
+  },
+  {
+   "id": 2,
+   "name": "Хрюкин",
+   "gender": "m"
+  },
+  {
+   "id": 3,
+   "name": "Елдырин",
+   "gender": "m"
+  },
+  {
+   "id": 4,
+   "name": "Прохор",
+   "gender": "m"
+  },
+  {
+   "id": 5,
+   "name": "Голоса из толпы",
+   "gender": "m"
+  }
+ ],
+ "lines": [
+  {
+   "n": 1,
+   "paragraph": 1,
+   "kind": "narration",
+   "speaker": 0,
+   "text": "Через базарную площадь идет полицейский надзиратель Очумелов в новой шинели и с узелком в руке."
+  },
+  {
+   "n": 2,
+   "paragraph": 1,
+   "kind": "narration",
+   "speaker": 0,
+   "text": "За ним шагает рыжий городовой с решетом, доверху наполненным конфискованным крыжовником."
+  },
+  {
+   "n": 3,
+   "paragraph": 1,
+   "kind": "narration",
+   "speaker": 0,
+   "text": "Кругом тишина..."
+  },
+  {
+   "n": 4,
+   "paragraph": 1,
+   "kind": "narration",
+   "speaker": 0,
+   "text": "На площади ни души..."
+  },
+  {
+   "n": 5,
+   "paragraph": 1,
+   "kind": "narration",
+   "speaker": 0,
+   "text": "Открытые двери лавок и кабаков глядят на свет божий уныло, как голодные пасти; около них нет даже нищих."
+  },
+  {
+   "n": 6,
+   "paragraph": 2,
+   "kind": "speech",
+   "speaker": 2,
+   "text": "— Так ты кусаться, окаянная?"
+  },
+  {
+   "n": 7,
+   "paragraph": 2,
+   "kind": "narration",
+   "speaker": 0,
+   "text": "— слышит вдруг Очумелов."
+  },
+  {
+   "n": 8,
+   "paragraph": 2,
+   "kind": "speech",
+   "speaker": 2,
+   "text": "— Ребята, не пущай ее!"
+  },
+  {
+   "n": 9,
+   "paragraph": 2,
+   "kind": "speech",
+   "speaker": 2,
+   "text": "Нынче не велено кусаться!"
+  },
+  {
+   "n": 10,
+   "paragraph": 2,
+   "kind": "speech",
+   "speaker": 2,
+   "text": "Держи!"
+  },
+  {
+   "n": 11,
+   "paragraph": 2,
+   "kind": "speech",
+   "speaker": 2,
+   "text": "А... а!"
+  },
+  {
+   "n": 12,
+   "paragraph": 3,
+   "kind": "narration",
+   "speaker": 0,
+   "text": "Слышен собачий визг."
+  },
+  {
+   "n": 13,
+   "paragraph": 3,
+   "kind": "narration",
+   "speaker": 0,
+   "text": "Очумелов глядит в сторону и видит: из дровяного склада купца Пичугина, прыгая на трех ногах и оглядываясь, бежит собака."
+  },
+  {
+   "n": 14,
+   "paragraph": 3,
+   "kind": "narration",
+   "speaker": 0,
+   "text": "За ней гонится человек в ситцевой крахмальной рубахе и расстегнутой жилетке."
+  },
+  {
+   "n": 15,
+   "paragraph": 3,
+   "kind": "narration",
+   "speaker": 0,
+   "text": "Он бежит за ней и, подавшись туловищем вперед, падает на землю и хватает собаку за задние лапы."
+  },
+  {
+   "n": 16,
+   "paragraph": 3,
+   "kind": "narration",
+   "speaker": 0,
+   "text": "Слышен вторично собачий визг и крик:"
+  },
+  {
+   "n": 17,
+   "paragraph": 3,
+   "kind": "speech",
+   "speaker": 5,
+   "text": "«Не пущай!»"
+  },
+  {
+   "n": 18,
+   "paragraph": 3,
+   "kind": "narration",
+   "speaker": 0,
+   "text": "Из лавок высовываются сонные физиономии, и скоро около дровяного склада, словно из земли выросши, собирается толпа."
+  },
+  {
+   "n": 19,
+   "paragraph": 4,
+   "kind": "speech",
+   "speaker": 3,
+   "text": "— Никак беспорядок, ваше благородие!.."
+  },
+  {
+   "n": 20,
+   "paragraph": 4,
+   "kind": "narration",
+   "speaker": 0,
+   "text": "— говорит городовой."
+  },
+  {
+   "n": 21,
+   "paragraph": 5,
+   "kind": "narration",
+   "speaker": 0,
+   "text": "Очумелов делает полуоборот налево и шагает к сборищу."
+  },
+  {
+   "n": 22,
+   "paragraph": 5,
+   "kind": "narration",
+   "speaker": 0,
+   "text": "Около самых ворот склада, видит он, стоит вышеписанный человек в расстегнутой жилетке и, подняв вверх правую руку, показывает толпе окровавленный палец."
+  },
+  {
+   "n": 23,
+   "paragraph": 5,
+   "kind": "narration",
+   "speaker": 0,
+   "text": "На полупьяном лице его как бы написано:"
+  },
+  {
+   "n": 24,
+   "paragraph": 5,
+   "kind": "speech",
+   "speaker": 2,
+   "text": "«Ужо я сорву с тебя, шельма!»"
+  },
+  {
+   "n": 25,
+   "paragraph": 5,
+   "kind": "narration",
+   "speaker": 0,
+   "text": "да и самый палец имеет вид знамения победы."
+  },
+  {
+   "n": 26,
+   "paragraph": 5,
+   "kind": "narration",
+   "speaker": 0,
+   "text": "В этом человеке Очумелов узнает золотых дел мастера Хрюкина."
+  },
+  {
+   "n": 27,
+   "paragraph": 5,
+   "kind": "narration",
+   "speaker": 0,
+   "text": "В центре толпы, растопырив передние ноги и дрожа всем телом, сидит на земле сам виновник скандала — белый борзой щенок с острой мордой и желтым пятном на спине."
+  },
+  {
+   "n": 28,
+   "paragraph": 5,
+   "kind": "narration",
+   "speaker": 0,
+   "text": "В слезящихся глазах его выражение тоски и ужаса."
+  },
+  {
+   "n": 29,
+   "paragraph": 6,
+   "kind": "speech",
+   "speaker": 1,
+   "text": "— По какому это случаю тут?"
+  },
+  {
+   "n": 30,
+   "paragraph": 6,
+   "kind": "narration",
+   "speaker": 0,
+   "text": "— спрашивает Очумелов, врезываясь в толпу."
+  },
+  {
+   "n": 31,
+   "paragraph": 6,
+   "kind": "speech",
+   "speaker": 1,
+   "text": "— Почему тут?"
+  },
+  {
+   "n": 32,
+   "paragraph": 6,
+   "kind": "speech",
+   "speaker": 1,
+   "text": "Это ты зачем палец?.."
+  },
+  {
+   "n": 33,
+   "paragraph": 6,
+   "kind": "speech",
+   "speaker": 1,
+   "text": "Кто кричал?"
+  },
+  {
+   "n": 34,
+   "paragraph": 7,
+   "kind": "speech",
+   "speaker": 2,
+   "text": "— Иду я, ваше благородие, никого не трогаю..."
+  },
+  {
+   "n": 35,
+   "paragraph": 7,
+   "kind": "narration",
+   "speaker": 0,
+   "text": "— начинает Хрюкин, кашляя в кулак."
+  },
+  {
+   "n": 36,
+   "paragraph": 7,
+   "kind": "speech",
+   "speaker": 2,
+   "text": "— Насчет дров с Митрий Митричем,— и вдруг эта подлая ни с того, ни с сего за палец..."
+  },
+  {
+   "n": 37,
+   "paragraph": 7,
+   "kind": "speech",
+   "speaker": 2,
+   "text": "Вы меня извините, я человек, который работающий..."
+  },
+  {
+   "n": 38,
+   "paragraph": 7,
+   "kind": "speech",
+   "speaker": 2,
+   "text": "Работа у меня мелкая."
+  },
+  {
+   "n": 39,
+   "paragraph": 7,
+   "kind": "speech",
+   "speaker": 2,
+   "text": "Пущай мне заплатят, потому — я этим пальцем, может, неделю не пошевельну..."
+  },
+  {
+   "n": 40,
+   "paragraph": 7,
+   "kind": "speech",
+   "speaker": 2,
+   "text": "Этого, ваше благородие, и в законе нет, чтоб от твари терпеть..."
+  },
+  {
+   "n": 41,
+   "paragraph": 7,
+   "kind": "speech",
+   "speaker": 2,
+   "text": "Ежели каждый будет кусаться, то лучше и не жить на свете..."
+  },
+  {
+   "n": 42,
+   "paragraph": 8,
+   "kind": "speech",
+   "speaker": 1,
+   "text": "— Гм!.."
+  },
+  {
+   "n": 43,
+   "paragraph": 8,
+   "kind": "speech",
+   "speaker": 1,
+   "text": "Хорошо..."
+  },
+  {
+   "n": 44,
+   "paragraph": 8,
+   "kind": "narration",
+   "speaker": 0,
+   "text": "— говорит Очумелов строго, кашляя и шевеля бровями."
+  },
+  {
+   "n": 45,
+   "paragraph": 8,
+   "kind": "speech",
+   "speaker": 1,
+   "text": "— Хорошо..."
+  },
+  {
+   "n": 46,
+   "paragraph": 8,
+   "kind": "speech",
+   "speaker": 1,
+   "text": "Чья собака?"
+  },
+  {
+   "n": 47,
+   "paragraph": 8,
+   "kind": "speech",
+   "speaker": 1,
+   "text": "Я этого так не оставлю."
+  },
+  {
+   "n": 48,
+   "paragraph": 8,
+   "kind": "speech",
+   "speaker": 1,
+   "text": "Я покажу вам, как собак распускать!"
+  },
+  {
+   "n": 49,
+   "paragraph": 8,
+   "kind": "speech",
+   "speaker": 1,
+   "text": "Пора обратить внимание на подобных господ, не желающих подчиняться постановлениям!"
+  },
+  {
+   "n": 50,
+   "paragraph": 8,
+   "kind": "speech",
+   "speaker": 1,
+   "text": "Как оштрафуют его, мерзавца, так он узнает у меня, что значит собака и прочий бродячий скот!"
+  },
+  {
+   "n": 51,
+   "paragraph": 8,
+   "kind": "speech",
+   "speaker": 1,
+   "text": "Я ему покажу Кузькину мать!.."
+  },
+  {
+   "n": 52,
+   "paragraph": 8,
+   "kind": "speech",
+   "speaker": 1,
+   "text": "Елдырин,"
+  },
+  {
+   "n": 53,
+   "paragraph": 8,
+   "kind": "narration",
+   "speaker": 0,
+   "text": "— обращается надзиратель к городовому,"
+  },
+  {
+   "n": 54,
+   "paragraph": 8,
+   "kind": "speech",
+   "speaker": 1,
+   "text": "— узнай, чья это собака, и составляй протокол!"
+  },
+  {
+   "n": 55,
+   "paragraph": 8,
+   "kind": "speech",
+   "speaker": 1,
+   "text": "А собаку истребить надо."
+  },
+  {
+   "n": 56,
+   "paragraph": 8,
+   "kind": "speech",
+   "speaker": 1,
+   "text": "Немедля!"
+  },
+  {
+   "n": 57,
+   "paragraph": 8,
+   "kind": "speech",
+   "speaker": 1,
+   "text": "Она наверное бешеная..."
+  },
+  {
+   "n": 58,
+   "paragraph": 8,
+   "kind": "speech",
+   "speaker": 1,
+   "text": "Чья это собака, спрашиваю?"
+  },
+  {
+   "n": 59,
+   "paragraph": 9,
+   "kind": "speech",
+   "speaker": 5,
+   "text": "— Это, кажись, генерала Жигалова!"
+  },
+  {
+   "n": 60,
+   "paragraph": 9,
+   "kind": "narration",
+   "speaker": 0,
+   "text": "— кричит кто-то из толпы."
+  },
+  {
+   "n": 61,
+   "paragraph": 10,
+   "kind": "speech",
+   "speaker": 1,
+   "text": "— Генерала Жигалова?"
+  },
+  {
+   "n": 62,
+   "paragraph": 10,
+   "kind": "speech",
+   "speaker": 1,
+   "text": "Гм!.."
+  },
+  {
+   "n": 63,
+   "paragraph": 10,
+   "kind": "speech",
+   "speaker": 1,
+   "text": "Сними-ка, Елдырин, с меня пальто..."
+  },
+  {
+   "n": 64,
+   "paragraph": 10,
+   "kind": "speech",
+   "speaker": 1,
+   "text": "Ужас как жарко!"
+  },
+  {
+   "n": 65,
+   "paragraph": 10,
+   "kind": "speech",
+   "speaker": 1,
+   "text": "Должно полагать, перед дождем..."
+  },
+  {
+   "n": 66,
+   "paragraph": 10,
+   "kind": "speech",
+   "speaker": 1,
+   "text": "Одного только я не понимаю: как она могла тебя укусить?"
+  },
+  {
+   "n": 67,
+   "paragraph": 10,
+   "kind": "narration",
+   "speaker": 0,
+   "text": "— обращается Очумелов к Хрюкину."
+  },
+  {
+   "n": 68,
+   "paragraph": 10,
+   "kind": "speech",
+   "speaker": 1,
+   "text": "— Нешто она достанет до пальца?"
+  },
+  {
+   "n": 69,
+   "paragraph": 10,
+   "kind": "speech",
+   "speaker": 1,
+   "text": "Она маленькая, а ты ведь вон какой здоровила!"
+  },
+  {
+   "n": 70,
+   "paragraph": 10,
+   "kind": "speech",
+   "speaker": 1,
+   "text": "Ты, должно быть, расковырял палец гвоздиком, а потом и пришла в твою голову идея, чтоб сорвать."
+  },
+  {
+   "n": 71,
+   "paragraph": 10,
+   "kind": "speech",
+   "speaker": 1,
+   "text": "Ты ведь... известный народ!"
+  },
+  {
+   "n": 72,
+   "paragraph": 10,
+   "kind": "speech",
+   "speaker": 1,
+   "text": "Знаю вас, чертей!"
+  },
+  {
+   "n": 73,
+   "paragraph": 11,
+   "kind": "speech",
+   "speaker": 5,
+   "text": "— Он, ваше благородие, цыгаркой ей в харю для смеха, а она — не будь дура и тяпни..."
+  },
+  {
+   "n": 74,
+   "paragraph": 11,
+   "kind": "speech",
+   "speaker": 5,
+   "text": "Вздорный человек, ваше благородие!"
+  },
+  {
+   "n": 75,
+   "paragraph": 12,
+   "kind": "speech",
+   "speaker": 2,
+   "text": "— Врешь кривой!"
+  },
+  {
+   "n": 76,
+   "paragraph": 12,
+   "kind": "speech",
+   "speaker": 2,
+   "text": "Не видал, так, стало быть, зачем врать?"
+  },
+  {
+   "n": 77,
+   "paragraph": 12,
+   "kind": "speech",
+   "speaker": 2,
+   "text": "Их благородие умный господин и понимают, ежели кто врет, а кто по совести, как перед богом..."
+  },
+  {
+   "n": 78,
+   "paragraph": 12,
+   "kind": "speech",
+   "speaker": 2,
+   "text": "А ежели я вру, так пущай мировой рассудит."
+  },
+  {
+   "n": 79,
+   "paragraph": 12,
+   "kind": "speech",
+   "speaker": 2,
+   "text": "У него в законе сказано..."
+  },
+  {
+   "n": 80,
+   "paragraph": 12,
+   "kind": "speech",
+   "speaker": 2,
+   "text": "Нынче все равны..."
+  },
+  {
+   "n": 81,
+   "paragraph": 12,
+   "kind": "speech",
+   "speaker": 2,
+   "text": "У меня у самого брат в жандармах... ежели хотите знать..."
+  },
+  {
+   "n": 82,
+   "paragraph": 13,
+   "kind": "speech",
+   "speaker": 1,
+   "text": "— Не рассуждать!"
+  },
+  {
+   "n": 83,
+   "paragraph": 14,
+   "kind": "speech",
+   "speaker": 3,
+   "text": "— Нет, это не генеральская..."
+  },
+  {
+   "n": 84,
+   "paragraph": 14,
+   "kind": "narration",
+   "speaker": 0,
+   "text": "— глубокомысленно замечает городовой."
+  },
+  {
+   "n": 85,
+   "paragraph": 14,
+   "kind": "speech",
+   "speaker": 3,
+   "text": "— У генерала таких нет."
+  },
+  {
+   "n": 86,
+   "paragraph": 14,
+   "kind": "speech",
+   "speaker": 3,
+   "text": "У него всё больше легавые..."
+  },
+  {
+   "n": 87,
+   "paragraph": 15,
+   "kind": "speech",
+   "speaker": 1,
+   "text": "— Ты это верно знаешь?"
+  },
+  {
+   "n": 88,
+   "paragraph": 16,
+   "kind": "speech",
+   "speaker": 3,
+   "text": "— Верно, ваше благородие..."
+  },
+  {
+   "n": 89,
+   "paragraph": 17,
+   "kind": "speech",
+   "speaker": 1,
+   "text": "— Я и сам знаю."
+  },
+  {
+   "n": 90,
+   "paragraph": 17,
+   "kind": "speech",
+   "speaker": 1,
+   "text": "У генерала собаки дорогие, породистые, а эта — чёрт знает что!"
+  },
+  {
+   "n": 91,
+   "paragraph": 17,
+   "kind": "speech",
+   "speaker": 1,
+   "text": "Ни шерсти, ни вида... подлость одна только..."
+  },
+  {
+   "n": 92,
+   "paragraph": 17,
+   "kind": "speech",
+   "speaker": 1,
+   "text": "И этакую собаку держать?!.."
+  },
+  {
+   "n": 93,
+   "paragraph": 17,
+   "kind": "speech",
+   "speaker": 1,
+   "text": "Где же у вас ум?"
+  },
+  {
+   "n": 94,
+   "paragraph": 17,
+   "kind": "speech",
+   "speaker": 1,
+   "text": "Попадись этакая собака в Петербурге или Москве, то знаете, что было бы?"
+  },
+  {
+   "n": 95,
+   "paragraph": 17,
+   "kind": "speech",
+   "speaker": 1,
+   "text": "Там не посмотрели бы в закон, а моментально — не дыши!"
+  },
+  {
+   "n": 96,
+   "paragraph": 17,
+   "kind": "speech",
+   "speaker": 1,
+   "text": "Ты, Хрюкин, пострадал и дела этого так не оставляй..."
+  },
+  {
+   "n": 97,
+   "paragraph": 17,
+   "kind": "speech",
+   "speaker": 1,
+   "text": "Нужно проучить!"
+  },
+  {
+   "n": 98,
+   "paragraph": 17,
+   "kind": "speech",
+   "speaker": 1,
+   "text": "Пора..."
+  },
+  {
+   "n": 99,
+   "paragraph": 18,
+   "kind": "speech",
+   "speaker": 3,
+   "text": "— А может быть, и генеральская..."
+  },
+  {
+   "n": 100,
+   "paragraph": 18,
+   "kind": "narration",
+   "speaker": 0,
+   "text": "— думает вслух городовой."
+  },
+  {
+   "n": 101,
+   "paragraph": 18,
+   "kind": "speech",
+   "speaker": 3,
+   "text": "— На морде у ней не написано..."
+  },
+  {
+   "n": 102,
+   "paragraph": 18,
+   "kind": "speech",
+   "speaker": 3,
+   "text": "Намедни во дворе у него такую видел."
+  },
+  {
+   "n": 103,
+   "paragraph": 19,
+   "kind": "speech",
+   "speaker": 5,
+   "text": "— Вестимо, генеральская!"
+  },
+  {
+   "n": 104,
+   "paragraph": 19,
+   "kind": "narration",
+   "speaker": 0,
+   "text": "— говорит голос из толпы."
+  },
+  {
+   "n": 105,
+   "paragraph": 20,
+   "kind": "speech",
+   "speaker": 1,
+   "text": "— Гм!.."
+  },
+  {
+   "n": 106,
+   "paragraph": 20,
+   "kind": "speech",
+   "speaker": 1,
+   "text": "Надень-ка, брат Елдырин, на меня пальто..."
+  },
+  {
+   "n": 107,
+   "paragraph": 20,
+   "kind": "speech",
+   "speaker": 1,
+   "text": "Что-то ветром подуло..."
+  },
+  {
+   "n": 108,
+   "paragraph": 20,
+   "kind": "speech",
+   "speaker": 1,
+   "text": "Знобит..."
+  },
+  {
+   "n": 109,
+   "paragraph": 20,
+   "kind": "speech",
+   "speaker": 1,
+   "text": "Ты отведешь ее к генералу и спросишь там."
+  },
+  {
+   "n": 110,
+   "paragraph": 20,
+   "kind": "speech",
+   "speaker": 1,
+   "text": "Скажешь, что я нашел и прислал..."
+  },
+  {
+   "n": 111,
+   "paragraph": 20,
+   "kind": "speech",
+   "speaker": 1,
+   "text": "И скажи, чтобы ее не выпускали на улицу..."
+  },
+  {
+   "n": 112,
+   "paragraph": 20,
+   "kind": "speech",
+   "speaker": 1,
+   "text": "Она, может быть, дорогая, а ежели каждый свинья будет ей в нос сигаркой тыкать, то долго ли испортить."
+  },
+  {
+   "n": 113,
+   "paragraph": 20,
+   "kind": "speech",
+   "speaker": 1,
+   "text": "Собака — нежная тварь..."
+  },
+  {
+   "n": 114,
+   "paragraph": 20,
+   "kind": "speech",
+   "speaker": 1,
+   "text": "А ты, болван, опусти руку!"
+  },
+  {
+   "n": 115,
+   "paragraph": 20,
+   "kind": "speech",
+   "speaker": 1,
+   "text": "Нечего свой дурацкий палец выставлять!"
+  },
+  {
+   "n": 116,
+   "paragraph": 20,
+   "kind": "speech",
+   "speaker": 1,
+   "text": "Сам виноват!.."
+  },
+  {
+   "n": 117,
+   "paragraph": 21,
+   "kind": "speech",
+   "speaker": 5,
+   "text": "— Повар генеральский идет, его спросим..."
+  },
+  {
+   "n": 118,
+   "paragraph": 21,
+   "kind": "speech",
+   "speaker": 5,
+   "text": "Эй, Прохор!"
+  },
+  {
+   "n": 119,
+   "paragraph": 21,
+   "kind": "speech",
+   "speaker": 5,
+   "text": "Поди-ка, милый, сюда!"
+  },
+  {
+   "n": 120,
+   "paragraph": 21,
+   "kind": "speech",
+   "speaker": 5,
+   "text": "Погляди на собаку..."
+  },
+  {
+   "n": 121,
+   "paragraph": 21,
+   "kind": "speech",
+   "speaker": 5,
+   "text": "Ваша?"
+  },
+  {
+   "n": 122,
+   "paragraph": 22,
+   "kind": "speech",
+   "speaker": 4,
+   "text": "— Выдумал!"
+  },
+  {
+   "n": 123,
+   "paragraph": 22,
+   "kind": "speech",
+   "speaker": 4,
+   "text": "Этаких у нас отродясь не бывало!"
+  },
+  {
+   "n": 124,
+   "paragraph": 23,
+   "kind": "speech",
+   "speaker": 1,
+   "text": "— И спрашивать тут долго нечего,"
+  },
+  {
+   "n": 125,
+   "paragraph": 23,
+   "kind": "narration",
+   "speaker": 0,
+   "text": "— говорит Очумелов."
+  },
+  {
+   "n": 126,
+   "paragraph": 23,
+   "kind": "speech",
+   "speaker": 1,
+   "text": "— Она бродячая!"
+  },
+  {
+   "n": 127,
+   "paragraph": 23,
+   "kind": "speech",
+   "speaker": 1,
+   "text": "Нечего тут долго разговаривать..."
+  },
+  {
+   "n": 128,
+   "paragraph": 23,
+   "kind": "speech",
+   "speaker": 1,
+   "text": "Ежели сказал, что бродячая, стало быть и бродячая..."
+  },
+  {
+   "n": 129,
+   "paragraph": 23,
+   "kind": "speech",
+   "speaker": 1,
+   "text": "Истребить, вот и всё."
+  },
+  {
+   "n": 130,
+   "paragraph": 24,
+   "kind": "speech",
+   "speaker": 4,
+   "text": "— Это не наша,"
+  },
+  {
+   "n": 131,
+   "paragraph": 24,
+   "kind": "narration",
+   "speaker": 0,
+   "text": "— продолжает Прохор."
+  },
+  {
+   "n": 132,
+   "paragraph": 24,
+   "kind": "speech",
+   "speaker": 4,
+   "text": "— Это генералова брата, что намеднись приехал."
+  },
+  {
+   "n": 133,
+   "paragraph": 24,
+   "kind": "speech",
+   "speaker": 4,
+   "text": "Наш не охотник до борзых."
+  },
+  {
+   "n": 134,
+   "paragraph": 24,
+   "kind": "speech",
+   "speaker": 4,
+   "text": "Брат ихний охоч..."
+  },
+  {
+   "n": 135,
+   "paragraph": 25,
+   "kind": "speech",
+   "speaker": 1,
+   "text": "— Да разве братец ихний приехали?"
+  },
+  {
+   "n": 136,
+   "paragraph": 25,
+   "kind": "speech",
+   "speaker": 1,
+   "text": "Владимир Иваныч?"
+  },
+  {
+   "n": 137,
+   "paragraph": 25,
+   "kind": "narration",
+   "speaker": 0,
+   "text": "— спрашивает Очумелов, и всё лицо его заливается улыбкой умиления."
+  },
+  {
+   "n": 138,
+   "paragraph": 25,
+   "kind": "speech",
+   "speaker": 1,
+   "text": "— Ишь ты, господи!"
+  },
+  {
+   "n": 139,
+   "paragraph": 25,
+   "kind": "speech",
+   "speaker": 1,
+   "text": "А я и не знал!"
+  },
+  {
+   "n": 140,
+   "paragraph": 25,
+   "kind": "speech",
+   "speaker": 1,
+   "text": "Погостить приехали?"
+  },
+  {
+   "n": 141,
+   "paragraph": 26,
+   "kind": "speech",
+   "speaker": 4,
+   "text": "— В гости..."
+  },
+  {
+   "n": 142,
+   "paragraph": 27,
+   "kind": "speech",
+   "speaker": 1,
+   "text": "— Ишь ты, господи..."
+  },
+  {
+   "n": 143,
+   "paragraph": 27,
+   "kind": "speech",
+   "speaker": 1,
+   "text": "Соскучились по братце..."
+  },
+  {
+   "n": 144,
+   "paragraph": 27,
+   "kind": "speech",
+   "speaker": 1,
+   "text": "А я ведь и не знал!"
+  },
+  {
+   "n": 145,
+   "paragraph": 27,
+   "kind": "speech",
+   "speaker": 1,
+   "text": "Так это ихняя собачка?"
+  },
+  {
+   "n": 146,
+   "paragraph": 27,
+   "kind": "speech",
+   "speaker": 1,
+   "text": "Очень рад..."
+  },
+  {
+   "n": 147,
+   "paragraph": 27,
+   "kind": "speech",
+   "speaker": 1,
+   "text": "Возьми ее..."
+  },
+  {
+   "n": 148,
+   "paragraph": 27,
+   "kind": "speech",
+   "speaker": 1,
+   "text": "Собачонка ничего себе..."
+  },
+  {
+   "n": 149,
+   "paragraph": 27,
+   "kind": "speech",
+   "speaker": 1,
+   "text": "Шустрая такая..."
+  },
+  {
+   "n": 150,
+   "paragraph": 27,
+   "kind": "speech",
+   "speaker": 1,
+   "text": "Цап этого за палец!"
+  },
+  {
+   "n": 151,
+   "paragraph": 27,
+   "kind": "speech",
+   "speaker": 1,
+   "text": "Ха-ха-ха..."
+  },
+  {
+   "n": 152,
+   "paragraph": 27,
+   "kind": "speech",
+   "speaker": 1,
+   "text": "Ну, чего дрожишь?"
+  },
+  {
+   "n": 153,
+   "paragraph": 27,
+   "kind": "speech",
+   "speaker": 1,
+   "text": "Ррр..."
+  },
+  {
+   "n": 154,
+   "paragraph": 27,
+   "kind": "speech",
+   "speaker": 1,
+   "text": "Рр..."
+  },
+  {
+   "n": 155,
+   "paragraph": 27,
+   "kind": "speech",
+   "speaker": 1,
+   "text": "Сердится, шельма... цуцык этакий..."
+  },
+  {
+   "n": 156,
+   "paragraph": 28,
+   "kind": "narration",
+   "speaker": 0,
+   "text": "Прохор зовет собаку и идет с ней от дровяного склада..."
+  },
+  {
+   "n": 157,
+   "paragraph": 28,
+   "kind": "narration",
+   "speaker": 0,
+   "text": "Толпа хохочет над Хрюкиным."
+  },
+  {
+   "n": 158,
+   "paragraph": 29,
+   "kind": "speech",
+   "speaker": 1,
+   "text": "— Я еще доберусь до тебя!"
+  },
+  {
+   "n": 159,
+   "paragraph": 29,
+   "kind": "narration",
+   "speaker": 0,
+   "text": "— грозит ему Очумелов и, запахиваясь в шинель, продолжает свой путь по базарной площади."
+  }
+ ]
+}

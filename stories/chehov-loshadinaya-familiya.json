@@ -1,0 +1,1329 @@
+{
+ "title": "Лошадиная фамилия",
+ "author": "Антон Чехов",
+ "language": "ru",
+ "text_source": "https://ilibrary.ru/text/988/p.1/index.html",
+ "listen": "https://book.actor/classics/81f74b18c1a3bf7b",
+ "speakers": [
+  {
+   "id": 0,
+   "name": "Рассказчик",
+   "gender": null
+  },
+  {
+   "id": 1,
+   "name": "Генерал Булдеев",
+   "gender": "m"
+  },
+  {
+   "id": 2,
+   "name": "Иван Евсеич",
+   "gender": "m"
+  },
+  {
+   "id": 3,
+   "name": "Генеральша",
+   "gender": "f"
+  },
+  {
+   "id": 4,
+   "name": "Домашние",
+   "gender": "f"
+  },
+  {
+   "id": 5,
+   "name": "Доктор",
+   "gender": "m"
+  }
+ ],
+ "lines": [
+  {
+   "n": 1,
+   "paragraph": 1,
+   "kind": "narration",
+   "speaker": 0,
+   "text": "У отставного генерал-майора Булдеева разболелись зубы."
+  },
+  {
+   "n": 2,
+   "paragraph": 1,
+   "kind": "narration",
+   "speaker": 0,
+   "text": "Он полоскал рот водкой, коньяком, прикладывал к больному зубу табачную копоть, опий, скипидар, керосин, мазал щеку йодом, в ушах у него была вата, смоченная в спирту, но всё это или не помогало, или вызывало тошноту."
+  },
+  {
+   "n": 3,
+   "paragraph": 1,
+   "kind": "narration",
+   "speaker": 0,
+   "text": "Приезжал доктор."
+  },
+  {
+   "n": 4,
+   "paragraph": 1,
+   "kind": "narration",
+   "speaker": 0,
+   "text": "Он поковырял в зубе, прописал хину, но и это не помогло."
+  },
+  {
+   "n": 5,
+   "paragraph": 1,
+   "kind": "narration",
+   "speaker": 0,
+   "text": "На предложение вырвать больной зуб генерал ответил отказом."
+  },
+  {
+   "n": 6,
+   "paragraph": 1,
+   "kind": "narration",
+   "speaker": 0,
+   "text": "Все домашние — жена, дети, прислуга, даже поваренок Петька предлагали каждый свое средство."
+  },
+  {
+   "n": 7,
+   "paragraph": 1,
+   "kind": "narration",
+   "speaker": 0,
+   "text": "Между прочим и приказчик Булдеева Иван Евсеич пришел к нему и посоветовал полечиться заговором."
+  },
+  {
+   "n": 8,
+   "paragraph": 2,
+   "kind": "speech",
+   "speaker": 2,
+   "text": "— Тут, в нашем уезде, ваше превосходительство,"
+  },
+  {
+   "n": 9,
+   "paragraph": 2,
+   "kind": "narration",
+   "speaker": 0,
+   "text": "— сказал он,"
+  },
+  {
+   "n": 10,
+   "paragraph": 2,
+   "kind": "speech",
+   "speaker": 2,
+   "text": "— лет десять назад служил акцизный Яков Васильич."
+  },
+  {
+   "n": 11,
+   "paragraph": 2,
+   "kind": "speech",
+   "speaker": 2,
+   "text": "Заговаривал зубы — первый сорт."
+  },
+  {
+   "n": 12,
+   "paragraph": 2,
+   "kind": "speech",
+   "speaker": 2,
+   "text": "Бывало, отвернется к окошку, пошепчет, поплюет — и как рукой!"
+  },
+  {
+   "n": 13,
+   "paragraph": 2,
+   "kind": "speech",
+   "speaker": 2,
+   "text": "Сила ему такая дадена..."
+  },
+  {
+   "n": 14,
+   "paragraph": 3,
+   "kind": "speech",
+   "speaker": 1,
+   "text": "— Где же он теперь?"
+  },
+  {
+   "n": 15,
+   "paragraph": 4,
+   "kind": "speech",
+   "speaker": 2,
+   "text": "— А после того, как его из акцизных увольнили, в Саратове у тещи живет."
+  },
+  {
+   "n": 16,
+   "paragraph": 4,
+   "kind": "speech",
+   "speaker": 2,
+   "text": "Теперь только зубами и кормится."
+  },
+  {
+   "n": 17,
+   "paragraph": 4,
+   "kind": "speech",
+   "speaker": 2,
+   "text": "Ежели у которого человека заболит зуб, то и идут к нему, помогает..."
+  },
+  {
+   "n": 18,
+   "paragraph": 4,
+   "kind": "speech",
+   "speaker": 2,
+   "text": "Тамошних, саратовских на дому у себя пользует, а ежели которые из других городов, то по телеграфу."
+  },
+  {
+   "n": 19,
+   "paragraph": 4,
+   "kind": "speech",
+   "speaker": 2,
+   "text": "Пошлите ему, ваше превосходительство, депешу, что так, мол, вот и так... у раба божьего Алексия зубы болят, прошу выпользовать."
+  },
+  {
+   "n": 20,
+   "paragraph": 4,
+   "kind": "speech",
+   "speaker": 2,
+   "text": "А деньги за лечение почтой пошлете."
+  },
+  {
+   "n": 21,
+   "paragraph": 5,
+   "kind": "speech",
+   "speaker": 1,
+   "text": "— Ерунда!"
+  },
+  {
+   "n": 22,
+   "paragraph": 5,
+   "kind": "speech",
+   "speaker": 1,
+   "text": "Шарлатанство!"
+  },
+  {
+   "n": 23,
+   "paragraph": 6,
+   "kind": "speech",
+   "speaker": 2,
+   "text": "— А вы попытайте, ваше превосходительство."
+  },
+  {
+   "n": 24,
+   "paragraph": 6,
+   "kind": "speech",
+   "speaker": 2,
+   "text": "До водки очень охотник, живет не с женой, а с немкой, ругатель, но, можно сказать, чудодейственный господин!"
+  },
+  {
+   "n": 25,
+   "paragraph": 7,
+   "kind": "speech",
+   "speaker": 3,
+   "text": "— Пошли, Алеша!"
+  },
+  {
+   "n": 26,
+   "paragraph": 7,
+   "kind": "narration",
+   "speaker": 0,
+   "text": "— взмолилась генеральша."
+  },
+  {
+   "n": 27,
+   "paragraph": 7,
+   "kind": "speech",
+   "speaker": 3,
+   "text": "— Ты вот не веришь в заговоры, а я на себе испытала."
+  },
+  {
+   "n": 28,
+   "paragraph": 7,
+   "kind": "speech",
+   "speaker": 3,
+   "text": "Хотя ты и не веришь, но отчего не послать?"
+  },
+  {
+   "n": 29,
+   "paragraph": 7,
+   "kind": "speech",
+   "speaker": 3,
+   "text": "Руки ведь не отвалятся от этого."
+  },
+  {
+   "n": 30,
+   "paragraph": 8,
+   "kind": "speech",
+   "speaker": 1,
+   "text": "— Ну, ладно,"
+  },
+  {
+   "n": 31,
+   "paragraph": 8,
+   "kind": "narration",
+   "speaker": 0,
+   "text": "— согласился Булдеев."
+  },
+  {
+   "n": 32,
+   "paragraph": 8,
+   "kind": "speech",
+   "speaker": 1,
+   "text": "— Тут не только что к акцизному, но и к чёрту депешу пошлешь..."
+  },
+  {
+   "n": 33,
+   "paragraph": 8,
+   "kind": "speech",
+   "speaker": 1,
+   "text": "Ох!"
+  },
+  {
+   "n": 34,
+   "paragraph": 8,
+   "kind": "speech",
+   "speaker": 1,
+   "text": "Мочи нет!"
+  },
+  {
+   "n": 35,
+   "paragraph": 8,
+   "kind": "speech",
+   "speaker": 1,
+   "text": "Ну, где твой акцизный живет?"
+  },
+  {
+   "n": 36,
+   "paragraph": 8,
+   "kind": "speech",
+   "speaker": 1,
+   "text": "Как к нему писать?"
+  },
+  {
+   "n": 37,
+   "paragraph": 9,
+   "kind": "narration",
+   "speaker": 0,
+   "text": "Генерал сел за стол и взял перо в руки."
+  },
+  {
+   "n": 38,
+   "paragraph": 10,
+   "kind": "speech",
+   "speaker": 2,
+   "text": "— Его в Саратове каждая собака знает,"
+  },
+  {
+   "n": 39,
+   "paragraph": 10,
+   "kind": "narration",
+   "speaker": 0,
+   "text": "— сказал приказчик."
+  },
+  {
+   "n": 40,
+   "paragraph": 10,
+   "kind": "speech",
+   "speaker": 2,
+   "text": "— Извольте писать, ваше превосходительство, в город Саратов, стало быть..."
+  },
+  {
+   "n": 41,
+   "paragraph": 10,
+   "kind": "speech",
+   "speaker": 2,
+   "text": "Его благородию господину Якову Васильичу..."
+  },
+  {
+   "n": 42,
+   "paragraph": 10,
+   "kind": "speech",
+   "speaker": 2,
+   "text": "Васильичу..."
+  },
+  {
+   "n": 43,
+   "paragraph": 11,
+   "kind": "speech",
+   "speaker": 1,
+   "text": "— Ну?"
+  },
+  {
+   "n": 44,
+   "paragraph": 12,
+   "kind": "speech",
+   "speaker": 2,
+   "text": "— Васильичу..."
+  },
+  {
+   "n": 45,
+   "paragraph": 12,
+   "kind": "speech",
+   "speaker": 2,
+   "text": "Якову Васильичу... а по фамилии..."
+  },
+  {
+   "n": 46,
+   "paragraph": 12,
+   "kind": "speech",
+   "speaker": 2,
+   "text": "А фамилию вот и забыл!.."
+  },
+  {
+   "n": 47,
+   "paragraph": 12,
+   "kind": "speech",
+   "speaker": 2,
+   "text": "Васильичу..."
+  },
+  {
+   "n": 48,
+   "paragraph": 12,
+   "kind": "speech",
+   "speaker": 2,
+   "text": "Чёрт..."
+  },
+  {
+   "n": 49,
+   "paragraph": 12,
+   "kind": "speech",
+   "speaker": 2,
+   "text": "Как же его фамилия?"
+  },
+  {
+   "n": 50,
+   "paragraph": 12,
+   "kind": "speech",
+   "speaker": 2,
+   "text": "Давеча, как сюда шел, помнил..."
+  },
+  {
+   "n": 51,
+   "paragraph": 12,
+   "kind": "speech",
+   "speaker": 2,
+   "text": "Позвольте-с..."
+  },
+  {
+   "n": 52,
+   "paragraph": 13,
+   "kind": "narration",
+   "speaker": 0,
+   "text": "Иван Евсеич поднял глаза к потолку и зашевелил губами."
+  },
+  {
+   "n": 53,
+   "paragraph": 13,
+   "kind": "narration",
+   "speaker": 0,
+   "text": "Булдеев и генеральша ожидали нетерпеливо."
+  },
+  {
+   "n": 54,
+   "paragraph": 14,
+   "kind": "speech",
+   "speaker": 1,
+   "text": "— Ну, что же?"
+  },
+  {
+   "n": 55,
+   "paragraph": 14,
+   "kind": "speech",
+   "speaker": 1,
+   "text": "Скорей думай!"
+  },
+  {
+   "n": 56,
+   "paragraph": 15,
+   "kind": "speech",
+   "speaker": 2,
+   "text": "— Сейчас..."
+  },
+  {
+   "n": 57,
+   "paragraph": 15,
+   "kind": "speech",
+   "speaker": 2,
+   "text": "Васильичу..."
+  },
+  {
+   "n": 58,
+   "paragraph": 15,
+   "kind": "speech",
+   "speaker": 2,
+   "text": "Якову Васильичу..."
+  },
+  {
+   "n": 59,
+   "paragraph": 15,
+   "kind": "speech",
+   "speaker": 2,
+   "text": "Забыл!"
+  },
+  {
+   "n": 60,
+   "paragraph": 15,
+   "kind": "speech",
+   "speaker": 2,
+   "text": "Такая еще простая фамилия... словно как бы лошадиная..."
+  },
+  {
+   "n": 61,
+   "paragraph": 15,
+   "kind": "speech",
+   "speaker": 2,
+   "text": "Кобылин?"
+  },
+  {
+   "n": 62,
+   "paragraph": 15,
+   "kind": "speech",
+   "speaker": 2,
+   "text": "Нет, не Кобылин."
+  },
+  {
+   "n": 63,
+   "paragraph": 15,
+   "kind": "speech",
+   "speaker": 2,
+   "text": "Постойте..."
+  },
+  {
+   "n": 64,
+   "paragraph": 15,
+   "kind": "speech",
+   "speaker": 2,
+   "text": "Жеребцов нешто?"
+  },
+  {
+   "n": 65,
+   "paragraph": 15,
+   "kind": "speech",
+   "speaker": 2,
+   "text": "Нет, и не Жеребцов."
+  },
+  {
+   "n": 66,
+   "paragraph": 15,
+   "kind": "speech",
+   "speaker": 2,
+   "text": "Помню, фамилия лошадиная, а какая — из головы вышибло..."
+  },
+  {
+   "n": 67,
+   "paragraph": 16,
+   "kind": "speech",
+   "speaker": 1,
+   "text": "— Жеребятников?"
+  },
+  {
+   "n": 68,
+   "paragraph": 17,
+   "kind": "speech",
+   "speaker": 2,
+   "text": "— Никак нет."
+  },
+  {
+   "n": 69,
+   "paragraph": 17,
+   "kind": "speech",
+   "speaker": 2,
+   "text": "Постойте..."
+  },
+  {
+   "n": 70,
+   "paragraph": 17,
+   "kind": "speech",
+   "speaker": 2,
+   "text": "Кобылицын..."
+  },
+  {
+   "n": 71,
+   "paragraph": 17,
+   "kind": "speech",
+   "speaker": 2,
+   "text": "Кобылятников..."
+  },
+  {
+   "n": 72,
+   "paragraph": 17,
+   "kind": "speech",
+   "speaker": 2,
+   "text": "Кобелев..."
+  },
+  {
+   "n": 73,
+   "paragraph": 18,
+   "kind": "speech",
+   "speaker": 1,
+   "text": "— Это уж собачья, а не лошадиная."
+  },
+  {
+   "n": 74,
+   "paragraph": 18,
+   "kind": "speech",
+   "speaker": 1,
+   "text": "Жеребчиков?"
+  },
+  {
+   "n": 75,
+   "paragraph": 19,
+   "kind": "speech",
+   "speaker": 2,
+   "text": "— Нет, и не Жеребчиков..."
+  },
+  {
+   "n": 76,
+   "paragraph": 19,
+   "kind": "speech",
+   "speaker": 2,
+   "text": "Лошадинин..."
+  },
+  {
+   "n": 77,
+   "paragraph": 19,
+   "kind": "speech",
+   "speaker": 2,
+   "text": "Лошаков..."
+  },
+  {
+   "n": 78,
+   "paragraph": 19,
+   "kind": "speech",
+   "speaker": 2,
+   "text": "Жеребкин..."
+  },
+  {
+   "n": 79,
+   "paragraph": 19,
+   "kind": "speech",
+   "speaker": 2,
+   "text": "Всё не то!"
+  },
+  {
+   "n": 80,
+   "paragraph": 20,
+   "kind": "speech",
+   "speaker": 1,
+   "text": "— Ну, так как же я буду ему писать?"
+  },
+  {
+   "n": 81,
+   "paragraph": 20,
+   "kind": "speech",
+   "speaker": 1,
+   "text": "Ты подумай!"
+  },
+  {
+   "n": 82,
+   "paragraph": 21,
+   "kind": "speech",
+   "speaker": 2,
+   "text": "— Сейчас."
+  },
+  {
+   "n": 83,
+   "paragraph": 21,
+   "kind": "speech",
+   "speaker": 2,
+   "text": "Лошадкин..."
+  },
+  {
+   "n": 84,
+   "paragraph": 21,
+   "kind": "speech",
+   "speaker": 2,
+   "text": "Кобылкин..."
+  },
+  {
+   "n": 85,
+   "paragraph": 21,
+   "kind": "speech",
+   "speaker": 2,
+   "text": "Коренной..."
+  },
+  {
+   "n": 86,
+   "paragraph": 22,
+   "kind": "speech",
+   "speaker": 3,
+   "text": "— Коренников?"
+  },
+  {
+   "n": 87,
+   "paragraph": 22,
+   "kind": "narration",
+   "speaker": 0,
+   "text": "— спросила генеральша."
+  },
+  {
+   "n": 88,
+   "paragraph": 23,
+   "kind": "speech",
+   "speaker": 2,
+   "text": "— Никак нет."
+  },
+  {
+   "n": 89,
+   "paragraph": 23,
+   "kind": "speech",
+   "speaker": 2,
+   "text": "Пристяжкин..."
+  },
+  {
+   "n": 90,
+   "paragraph": 23,
+   "kind": "speech",
+   "speaker": 2,
+   "text": "Нет, не то!"
+  },
+  {
+   "n": 91,
+   "paragraph": 23,
+   "kind": "speech",
+   "speaker": 2,
+   "text": "Забыл!"
+  },
+  {
+   "n": 92,
+   "paragraph": 24,
+   "kind": "speech",
+   "speaker": 1,
+   "text": "— Так зачем же, чёрт тебя возьми, с советами лезешь, ежели забыл?"
+  },
+  {
+   "n": 93,
+   "paragraph": 24,
+   "kind": "narration",
+   "speaker": 0,
+   "text": "— рассердился генерал."
+  },
+  {
+   "n": 94,
+   "paragraph": 24,
+   "kind": "speech",
+   "speaker": 1,
+   "text": "— Ступай отсюда вон!"
+  },
+  {
+   "n": 95,
+   "paragraph": 25,
+   "kind": "narration",
+   "speaker": 0,
+   "text": "Иван Евсеич медленно вышел, а генерал схватил себя за щеку и заходил по комнатам."
+  },
+  {
+   "n": 96,
+   "paragraph": 26,
+   "kind": "speech",
+   "speaker": 1,
+   "text": "— Ой, батюшки!"
+  },
+  {
+   "n": 97,
+   "paragraph": 26,
+   "kind": "narration",
+   "speaker": 0,
+   "text": "— вопил он."
+  },
+  {
+   "n": 98,
+   "paragraph": 26,
+   "kind": "speech",
+   "speaker": 1,
+   "text": "— Ой, матушки!"
+  },
+  {
+   "n": 99,
+   "paragraph": 26,
+   "kind": "speech",
+   "speaker": 1,
+   "text": "Ох, света белого не вижу!"
+  },
+  {
+   "n": 100,
+   "paragraph": 27,
+   "kind": "narration",
+   "speaker": 0,
+   "text": "Приказчик вышел в сад и, подняв к небу глаза, стал припоминать фамилию акцизного:"
+  },
+  {
+   "n": 101,
+   "paragraph": 28,
+   "kind": "speech",
+   "speaker": 2,
+   "text": "— Жеребчиков..."
+  },
+  {
+   "n": 102,
+   "paragraph": 28,
+   "kind": "speech",
+   "speaker": 2,
+   "text": "Жеребковский..."
+  },
+  {
+   "n": 103,
+   "paragraph": 28,
+   "kind": "speech",
+   "speaker": 2,
+   "text": "Жеребенко..."
+  },
+  {
+   "n": 104,
+   "paragraph": 28,
+   "kind": "speech",
+   "speaker": 2,
+   "text": "Нет, не то!"
+  },
+  {
+   "n": 105,
+   "paragraph": 28,
+   "kind": "speech",
+   "speaker": 2,
+   "text": "Лошадинский..."
+  },
+  {
+   "n": 106,
+   "paragraph": 28,
+   "kind": "speech",
+   "speaker": 2,
+   "text": "Лошадевич..."
+  },
+  {
+   "n": 107,
+   "paragraph": 28,
+   "kind": "speech",
+   "speaker": 2,
+   "text": "Жеребкович..."
+  },
+  {
+   "n": 108,
+   "paragraph": 28,
+   "kind": "speech",
+   "speaker": 2,
+   "text": "Кобылянский..."
+  },
+  {
+   "n": 109,
+   "paragraph": 29,
+   "kind": "narration",
+   "speaker": 0,
+   "text": "Немного погодя его позвали к господам."
+  },
+  {
+   "n": 110,
+   "paragraph": 30,
+   "kind": "speech",
+   "speaker": 1,
+   "text": "— Вспомнил?"
+  },
+  {
+   "n": 111,
+   "paragraph": 30,
+   "kind": "narration",
+   "speaker": 0,
+   "text": "— спросил генерал."
+  },
+  {
+   "n": 112,
+   "paragraph": 31,
+   "kind": "speech",
+   "speaker": 2,
+   "text": "— Никак нет, ваше превосходительство."
+  },
+  {
+   "n": 113,
+   "paragraph": 32,
+   "kind": "speech",
+   "speaker": 1,
+   "text": "— Может быть, Конявский?"
+  },
+  {
+   "n": 114,
+   "paragraph": 32,
+   "kind": "speech",
+   "speaker": 1,
+   "text": "Лошадников?"
+  },
+  {
+   "n": 115,
+   "paragraph": 32,
+   "kind": "speech",
+   "speaker": 1,
+   "text": "Нет?"
+  },
+  {
+   "n": 116,
+   "paragraph": 33,
+   "kind": "narration",
+   "speaker": 0,
+   "text": "И в доме, все наперерыв, стали изобретать фамилии."
+  },
+  {
+   "n": 117,
+   "paragraph": 33,
+   "kind": "narration",
+   "speaker": 0,
+   "text": "Перебрали все возрасты, полы и породы лошадей, вспомнили гриву, копыта, сбрую..."
+  },
+  {
+   "n": 118,
+   "paragraph": 33,
+   "kind": "narration",
+   "speaker": 0,
+   "text": "В доме, в саду, в людской и кухне люди ходили из угла в угол и, почесывая лбы, искали фамилию..."
+  },
+  {
+   "n": 119,
+   "paragraph": 34,
+   "kind": "narration",
+   "speaker": 0,
+   "text": "Приказчика то и дело требовали в дом."
+  },
+  {
+   "n": 120,
+   "paragraph": 35,
+   "kind": "speech",
+   "speaker": 4,
+   "text": "— Табунов?"
+  },
+  {
+   "n": 121,
+   "paragraph": 35,
+   "kind": "narration",
+   "speaker": 0,
+   "text": "— спрашивали у него."
+  },
+  {
+   "n": 122,
+   "paragraph": 35,
+   "kind": "speech",
+   "speaker": 4,
+   "text": "— Копытин?"
+  },
+  {
+   "n": 123,
+   "paragraph": 35,
+   "kind": "speech",
+   "speaker": 4,
+   "text": "Жеребовский?"
+  },
+  {
+   "n": 124,
+   "paragraph": 36,
+   "kind": "speech",
+   "speaker": 2,
+   "text": "— Никак нет,"
+  },
+  {
+   "n": 125,
+   "paragraph": 36,
+   "kind": "narration",
+   "speaker": 0,
+   "text": "— отвечал Иван Евсеич и, подняв вверх глаза, продолжал думать вслух."
+  },
+  {
+   "n": 126,
+   "paragraph": 36,
+   "kind": "speech",
+   "speaker": 2,
+   "text": "— Коненко..."
+  },
+  {
+   "n": 127,
+   "paragraph": 36,
+   "kind": "speech",
+   "speaker": 2,
+   "text": "Конченко..."
+  },
+  {
+   "n": 128,
+   "paragraph": 36,
+   "kind": "speech",
+   "speaker": 2,
+   "text": "Жеребеев..."
+  },
+  {
+   "n": 129,
+   "paragraph": 36,
+   "kind": "speech",
+   "speaker": 2,
+   "text": "Кобылеев..."
+  },
+  {
+   "n": 130,
+   "paragraph": 37,
+   "kind": "speech",
+   "speaker": 4,
+   "text": "— Папа!"
+  },
+  {
+   "n": 131,
+   "paragraph": 37,
+   "kind": "narration",
+   "speaker": 0,
+   "text": "— кричали из детской."
+  },
+  {
+   "n": 132,
+   "paragraph": 37,
+   "kind": "speech",
+   "speaker": 4,
+   "text": "— Тройкин!"
+  },
+  {
+   "n": 133,
+   "paragraph": 37,
+   "kind": "speech",
+   "speaker": 4,
+   "text": "Уздечкин!"
+  },
+  {
+   "n": 134,
+   "paragraph": 38,
+   "kind": "narration",
+   "speaker": 0,
+   "text": "Взбудоражилась вся усадьба."
+  },
+  {
+   "n": 135,
+   "paragraph": 38,
+   "kind": "narration",
+   "speaker": 0,
+   "text": "Нетерпеливый, замученный генерал пообещал дать пять рублей тому, кто вспомнит настоящую фамилию, и за Иваном Евсеичем стали ходить целыми толпами..."
+  },
+  {
+   "n": 136,
+   "paragraph": 39,
+   "kind": "speech",
+   "speaker": 4,
+   "text": "— Гнедов!"
+  },
+  {
+   "n": 137,
+   "paragraph": 39,
+   "kind": "narration",
+   "speaker": 0,
+   "text": "— говорили ему."
+  },
+  {
+   "n": 138,
+   "paragraph": 39,
+   "kind": "speech",
+   "speaker": 4,
+   "text": "— Рысистый!"
+  },
+  {
+   "n": 139,
+   "paragraph": 39,
+   "kind": "speech",
+   "speaker": 4,
+   "text": "Лошадицкий!"
+  },
+  {
+   "n": 140,
+   "paragraph": 40,
+   "kind": "narration",
+   "speaker": 0,
+   "text": "Но наступил вечер, а фамилия всё еще не была найдена."
+  },
+  {
+   "n": 141,
+   "paragraph": 40,
+   "kind": "narration",
+   "speaker": 0,
+   "text": "Так и спать легли, не послав телеграммы."
+  },
+  {
+   "n": 142,
+   "paragraph": 41,
+   "kind": "narration",
+   "speaker": 0,
+   "text": "Генерал не спал всю ночь, ходил из угла в угол и стонал..."
+  },
+  {
+   "n": 143,
+   "paragraph": 41,
+   "kind": "narration",
+   "speaker": 0,
+   "text": "В третьем часу утра он вышел из дому и постучался в окно к приказчику."
+  },
+  {
+   "n": 144,
+   "paragraph": 42,
+   "kind": "speech",
+   "speaker": 1,
+   "text": "— Не Меринов ли?"
+  },
+  {
+   "n": 145,
+   "paragraph": 42,
+   "kind": "narration",
+   "speaker": 0,
+   "text": "— спросил он плачущим голосом."
+  },
+  {
+   "n": 146,
+   "paragraph": 43,
+   "kind": "speech",
+   "speaker": 2,
+   "text": "— Нет, не Меринов, ваше превосходительство,"
+  },
+  {
+   "n": 147,
+   "paragraph": 43,
+   "kind": "narration",
+   "speaker": 0,
+   "text": "— ответил Иван Евсеич и виновато вздохнул."
+  },
+  {
+   "n": 148,
+   "paragraph": 44,
+   "kind": "speech",
+   "speaker": 1,
+   "text": "— Да может быть, фамилия не лошадиная, а какая-нибудь другая!"
+  },
+  {
+   "n": 149,
+   "paragraph": 45,
+   "kind": "speech",
+   "speaker": 2,
+   "text": "— Истинно слово, ваше превосходительство, лошадиная..."
+  },
+  {
+   "n": 150,
+   "paragraph": 45,
+   "kind": "speech",
+   "speaker": 2,
+   "text": "Это очень даже отлично помню."
+  },
+  {
+   "n": 151,
+   "paragraph": 46,
+   "kind": "speech",
+   "speaker": 1,
+   "text": "— Экий ты какой, братец, беспамятный..."
+  },
+  {
+   "n": 152,
+   "paragraph": 46,
+   "kind": "speech",
+   "speaker": 1,
+   "text": "Для меня теперь эта фамилия дороже, кажется, всего на свете."
+  },
+  {
+   "n": 153,
+   "paragraph": 46,
+   "kind": "speech",
+   "speaker": 1,
+   "text": "Замучился!"
+  },
+  {
+   "n": 154,
+   "paragraph": 47,
+   "kind": "narration",
+   "speaker": 0,
+   "text": "Утром генерал опять послал за доктором."
+  },
+  {
+   "n": 155,
+   "paragraph": 48,
+   "kind": "speech",
+   "speaker": 1,
+   "text": "— Пускай рвет!"
+  },
+  {
+   "n": 156,
+   "paragraph": 48,
+   "kind": "narration",
+   "speaker": 0,
+   "text": "— решил он."
+  },
+  {
+   "n": 157,
+   "paragraph": 48,
+   "kind": "speech",
+   "speaker": 1,
+   "text": "— Нет больше сил терпеть..."
+  },
+  {
+   "n": 158,
+   "paragraph": 49,
+   "kind": "narration",
+   "speaker": 0,
+   "text": "Приехал доктор и вырвал больной зуб."
+  },
+  {
+   "n": 159,
+   "paragraph": 49,
+   "kind": "narration",
+   "speaker": 0,
+   "text": "Боль утихла тотчас же, и генерал успокоился."
+  },
+  {
+   "n": 160,
+   "paragraph": 49,
+   "kind": "narration",
+   "speaker": 0,
+   "text": "Сделав свое дело и получив, что следует, за труд, доктор сел в свою бричку и поехал домой."
+  },
+  {
+   "n": 161,
+   "paragraph": 49,
+   "kind": "narration",
+   "speaker": 0,
+   "text": "За воротами в поле он встретил Ивана Евсеича..."
+  },
+  {
+   "n": 162,
+   "paragraph": 49,
+   "kind": "narration",
+   "speaker": 0,
+   "text": "Приказчик стоял на краю дороги и, глядя сосредоточенно себе под ноги, о чем-то думал."
+  },
+  {
+   "n": 163,
+   "paragraph": 49,
+   "kind": "narration",
+   "speaker": 0,
+   "text": "Судя по морщинам, бороздившим его лоб, и по выражению глаз, думы его были напряженны, мучительны..."
+  },
+  {
+   "n": 164,
+   "paragraph": 50,
+   "kind": "speech",
+   "speaker": 2,
+   "text": "— Буланов..."
+  },
+  {
+   "n": 165,
+   "paragraph": 50,
+   "kind": "speech",
+   "speaker": 2,
+   "text": "Чересседельников..."
+  },
+  {
+   "n": 166,
+   "paragraph": 50,
+   "kind": "narration",
+   "speaker": 0,
+   "text": "— бормотал он."
+  },
+  {
+   "n": 167,
+   "paragraph": 50,
+   "kind": "speech",
+   "speaker": 2,
+   "text": "— Засупонин..."
+  },
+  {
+   "n": 168,
+   "paragraph": 50,
+   "kind": "speech",
+   "speaker": 2,
+   "text": "Лошадский..."
+  },
+  {
+   "n": 169,
+   "paragraph": 51,
+   "kind": "speech",
+   "speaker": 5,
+   "text": "— Иван Евсеич!"
+  },
+  {
+   "n": 170,
+   "paragraph": 51,
+   "kind": "narration",
+   "speaker": 0,
+   "text": "— обратился к нему доктор."
+  },
+  {
+   "n": 171,
+   "paragraph": 51,
+   "kind": "speech",
+   "speaker": 5,
+   "text": "— Не могу ли я, голубчик, купить у вас четвертей пять овса?"
+  },
+  {
+   "n": 172,
+   "paragraph": 51,
+   "kind": "speech",
+   "speaker": 5,
+   "text": "Мне продают наши мужички овес, да уж больно плохой..."
+  },
+  {
+   "n": 173,
+   "paragraph": 52,
+   "kind": "narration",
+   "speaker": 0,
+   "text": "Иван Евсеич тупо поглядел на доктора, как-то дико улыбнулся и, не сказав в ответ ни одного слова, всплеснув руками, побежал к усадьбе с такой быстротой, точно за ним гналась бешеная собака."
+  },
+  {
+   "n": 174,
+   "paragraph": 53,
+   "kind": "speech",
+   "speaker": 2,
+   "text": "— Надумал, ваше превосходительство!"
+  },
+  {
+   "n": 175,
+   "paragraph": 53,
+   "kind": "narration",
+   "speaker": 0,
+   "text": "— закричал он радостно, не своим голосом, влетая в кабинет к генералу."
+  },
+  {
+   "n": 176,
+   "paragraph": 53,
+   "kind": "speech",
+   "speaker": 2,
+   "text": "— Надумал, дай бог здоровья доктору!"
+  },
+  {
+   "n": 177,
+   "paragraph": 53,
+   "kind": "speech",
+   "speaker": 2,
+   "text": "Овсов!"
+  },
+  {
+   "n": 178,
+   "paragraph": 53,
+   "kind": "speech",
+   "speaker": 2,
+   "text": "Овсов фамилия акцизного!"
+  },
+  {
+   "n": 179,
+   "paragraph": 53,
+   "kind": "speech",
+   "speaker": 2,
+   "text": "Овсов, ваше превосходительство!"
+  },
+  {
+   "n": 180,
+   "paragraph": 53,
+   "kind": "speech",
+   "speaker": 2,
+   "text": "Посылайте депешу Овсову!"
+  },
+  {
+   "n": 181,
+   "paragraph": 54,
+   "kind": "speech",
+   "speaker": 1,
+   "text": "— На-кося!"
+  },
+  {
+   "n": 182,
+   "paragraph": 54,
+   "kind": "narration",
+   "speaker": 0,
+   "text": "— сказал генерал с презрением и поднес к лицу его два кукиша."
+  },
+  {
+   "n": 183,
+   "paragraph": 54,
+   "kind": "speech",
+   "speaker": 1,
+   "text": "— Не нужно мне теперь твоей лошадиной фамилии!"
+  },
+  {
+   "n": 184,
+   "paragraph": 54,
+   "kind": "speech",
+   "speaker": 1,
+   "text": "На-кося!"
+  }
+ ]
+}

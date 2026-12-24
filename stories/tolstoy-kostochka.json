@@ -1,0 +1,185 @@
+{
+ "title": "Косточка",
+ "author": "Лев Толстой",
+ "language": "ru",
+ "text_source": "https://ilibrary.ru/text/5460/p.1/c.5468/index.html",
+ "listen": "https://book.actor/classics/e3e899b45240b1d1",
+ "speakers": [
+  {
+   "id": 0,
+   "name": "Рассказчик",
+   "gender": null
+  },
+  {
+   "id": 1,
+   "name": "Отец",
+   "gender": "m"
+  },
+  {
+   "id": 2,
+   "name": "Дети",
+   "gender": "f"
+  },
+  {
+   "id": 3,
+   "name": "Ваня",
+   "gender": "m"
+  }
+ ],
+ "lines": [
+  {
+   "n": 1,
+   "paragraph": 1,
+   "kind": "narration",
+   "speaker": 0,
+   "text": "Купила мать слив и хотела их дать детям после обеда."
+  },
+  {
+   "n": 2,
+   "paragraph": 1,
+   "kind": "narration",
+   "speaker": 0,
+   "text": "Они лежали на тарелке."
+  },
+  {
+   "n": 3,
+   "paragraph": 1,
+   "kind": "narration",
+   "speaker": 0,
+   "text": "Ваня никогда не ел слив и все нюхал их."
+  },
+  {
+   "n": 4,
+   "paragraph": 1,
+   "kind": "narration",
+   "speaker": 0,
+   "text": "И очень они ему нравились."
+  },
+  {
+   "n": 5,
+   "paragraph": 1,
+   "kind": "narration",
+   "speaker": 0,
+   "text": "Очень хотелось съесть."
+  },
+  {
+   "n": 6,
+   "paragraph": 1,
+   "kind": "narration",
+   "speaker": 0,
+   "text": "Он все ходил мимо слив."
+  },
+  {
+   "n": 7,
+   "paragraph": 1,
+   "kind": "narration",
+   "speaker": 0,
+   "text": "Когда никого не было в горнице, он не удержался, схватил одну сливу и съел."
+  },
+  {
+   "n": 8,
+   "paragraph": 1,
+   "kind": "narration",
+   "speaker": 0,
+   "text": "Перед обедом мать сочла сливы и видит, одной нет."
+  },
+  {
+   "n": 9,
+   "paragraph": 1,
+   "kind": "narration",
+   "speaker": 0,
+   "text": "Она сказала отцу."
+  },
+  {
+   "n": 10,
+   "paragraph": 2,
+   "kind": "narration",
+   "speaker": 0,
+   "text": "За обедом отец и говорит:"
+  },
+  {
+   "n": 11,
+   "paragraph": 2,
+   "kind": "speech",
+   "speaker": 1,
+   "text": "«А что, дети, не съел ли кто-нибудь одну сливу?»"
+  },
+  {
+   "n": 12,
+   "paragraph": 2,
+   "kind": "narration",
+   "speaker": 0,
+   "text": "Все сказали:"
+  },
+  {
+   "n": 13,
+   "paragraph": 2,
+   "kind": "speech",
+   "speaker": 2,
+   "text": "«Нет»."
+  },
+  {
+   "n": 14,
+   "paragraph": 2,
+   "kind": "narration",
+   "speaker": 0,
+   "text": "Ваня покраснел как рак, и сказал тоже:"
+  },
+  {
+   "n": 15,
+   "paragraph": 2,
+   "kind": "speech",
+   "speaker": 3,
+   "text": "«Нет, я не ел»."
+  },
+  {
+   "n": 16,
+   "paragraph": 3,
+   "kind": "narration",
+   "speaker": 0,
+   "text": "Тогда отец сказал:"
+  },
+  {
+   "n": 17,
+   "paragraph": 3,
+   "kind": "speech",
+   "speaker": 1,
+   "text": "«Что съел кто-нибудь из вас, это нехорошо; но не в том беда."
+  },
+  {
+   "n": 18,
+   "paragraph": 3,
+   "kind": "speech",
+   "speaker": 1,
+   "text": "Беда в том, что в сливах есть косточки, и если кто не умеет их есть и проглотит косточку, то через день умрет."
+  },
+  {
+   "n": 19,
+   "paragraph": 3,
+   "kind": "speech",
+   "speaker": 1,
+   "text": "Я этого боюсь»."
+  },
+  {
+   "n": 20,
+   "paragraph": 4,
+   "kind": "narration",
+   "speaker": 0,
+   "text": "Ваня побледнел и сказал:"
+  },
+  {
+   "n": 21,
+   "paragraph": 4,
+   "kind": "speech",
+   "speaker": 3,
+   "text": "«Нет, я косточку бросил за окошко»."
+  },
+  {
+   "n": 22,
+   "paragraph": 5,
+   "kind": "narration",
+   "speaker": 0,
+   "text": "И все засмеялись, а Ваня заплакал."
+  }
+ ]
+}
